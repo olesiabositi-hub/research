@@ -6,7 +6,7 @@
     "to": "2026-09-30T23:59:59Z",
     "label": "Q3 2026"
   },
-  "updated_at": "2026-11-23T16:51:52.658Z",
+  "updated_at": "2026-11-30T17:48:12.213Z",
   "source_label": "YouTube Data API v3",
   "note": "Публичные данные YouTube. Число роликов относится к публикациям за Q3 2026; просмотры и подписчики — снимок на дату updated_at. В сбор включены только явно привязанные/проверенные каналы; остальные бренды помечены not_configured и не подменяются автоматическим поиском.",
   "summary": {
@@ -37,20 +37,20 @@
       "match_score": 1,
       "match_method": "configured",
       "match_candidates": null,
-      "subscribers": 34800,
+      "subscribers": 34900,
       "subscribers_hidden": false,
-      "channel_total_videos": 1360,
+      "channel_total_videos": 1367,
       "q3_videos": 86,
-      "q3_views_total": 407021,
-      "q3_views_average": 4732.802325581395,
+      "q3_views_total": 410275,
+      "q3_views_average": 4770.639534883721,
       "q3_views_median": 2711.5,
       "top_video": {
         "id": "MKNg7gwnUX0",
         "title": "System Design на собеседовании: ошибки, которые тебя топят",
         "published_at": "2026-07-03T12:00:20Z",
-        "views": 69233,
-        "likes": 1775,
-        "comments": 299,
+        "views": 70896,
+        "likes": 1802,
+        "comments": 301,
         "url": "https://www.youtube.com/watch?v=MKNg7gwnUX0"
       },
       "videos": [
@@ -58,7 +58,7 @@
           "id": "UP46wnb5oJo",
           "title": "Как обойти Security Gate? #avitotech",
           "published_at": "2026-09-30T12:17:04Z",
-          "views": 2094,
+          "views": 2093,
           "likes": 37,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=UP46wnb5oJo"
@@ -67,7 +67,7 @@
           "id": "RBChn_YTcWs",
           "title": "ИИ заменит аналитика?",
           "published_at": "2026-09-30T09:00:33Z",
-          "views": 9539,
+          "views": 9556,
           "likes": 99,
           "comments": 7,
           "url": "https://www.youtube.com/watch?v=RBChn_YTcWs"
@@ -76,7 +76,7 @@
           "id": "DhnfKiIhOwE",
           "title": "Растим инженеров для себя #avitotech #подкаст #backend #work  #productivity",
           "published_at": "2026-09-29T08:00:23Z",
-          "views": 8131,
+          "views": 8134,
           "likes": 49,
           "comments": 9,
           "url": "https://www.youtube.com/watch?v=DhnfKiIhOwE"
@@ -85,7 +85,7 @@
           "id": "ulOiTqBfvCg",
           "title": "Как из одной ссылки собрать полный взлом сервера",
           "published_at": "2026-09-28T13:00:06Z",
-          "views": 1653,
+          "views": 1656,
           "likes": 22,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=ulOiTqBfvCg"
@@ -103,7 +103,7 @@
           "id": "L4cTdXmJPVs",
           "title": "Найм в QA: правда ли тестирование — легкий путь в IT?",
           "published_at": "2026-09-28T09:32:36Z",
-          "views": 1243,
+          "views": 1244,
           "likes": 11,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=L4cTdXmJPVs"
@@ -112,7 +112,7 @@
           "id": "29Kv6mNlp5I",
           "title": "Что из OWASP можно уже использовать в работе #avitotech",
           "published_at": "2026-09-27T11:15:34Z",
-          "views": 2961,
+          "views": 2964,
           "likes": 50,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=29Kv6mNlp5I"
@@ -121,8 +121,8 @@
           "id": "WfaeI-zsKpI",
           "title": "Avito.Tech.Conf 2026",
           "published_at": "2026-09-26T16:33:51Z",
-          "views": 7997,
-          "likes": 83,
+          "views": 8019,
+          "likes": 82,
           "comments": 6,
           "url": "https://www.youtube.com/watch?v=WfaeI-zsKpI"
         },
@@ -130,7 +130,7 @@
           "id": "4fKw0syPQwU",
           "title": "Какие задачи решает Digital Immune System",
           "published_at": "2026-09-24T12:00:25Z",
-          "views": 1456,
+          "views": 1457,
           "likes": 8,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=4fKw0syPQwU"
@@ -148,7 +148,7 @@
           "id": "rT3ua0w_CCw",
           "title": "Digital Immune System: мониторинга, SRE и автотестов уже недостаточно | В SREду на кухне | AvitoTech",
           "published_at": "2026-09-23T12:00:08Z",
-          "views": 2103,
+          "views": 2111,
           "likes": 15,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=rT3ua0w_CCw"
@@ -175,7 +175,7 @@
           "id": "gvxNxwLDeSU",
           "title": "Что нужно для создания MCP? #avitotech",
           "published_at": "2026-09-20T07:00:02Z",
-          "views": 2383,
+          "views": 2385,
           "likes": 61,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=gvxNxwLDeSU"
@@ -193,7 +193,7 @@
           "id": "UX3aHHDptj8",
           "title": "Прочитать шум и захватить сервер: два хакерских трюка с HoneyBadger CTF",
           "published_at": "2026-09-18T12:15:06Z",
-          "views": 2094,
+          "views": 2097,
           "likes": 17,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=UX3aHHDptj8"
@@ -202,7 +202,7 @@
           "id": "0GL9XHEbICM",
           "title": "Маленький, но продуктовый инженер #avitotech #подкаст #backend #work  #productivity",
           "published_at": "2026-09-17T13:47:48Z",
-          "views": 7573,
+          "views": 7574,
           "likes": 50,
           "comments": 15,
           "url": "https://www.youtube.com/watch?v=0GL9XHEbICM"
@@ -211,8 +211,8 @@
           "id": "PVfDiVrlzQ0",
           "title": "Как начать использовать SDD? #avitotech",
           "published_at": "2026-09-16T12:45:01Z",
-          "views": 3743,
-          "likes": 52,
+          "views": 3778,
+          "likes": 53,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=PVfDiVrlzQ0"
         },
@@ -229,8 +229,8 @@
           "id": "8IcZfZjvJQQ",
           "title": "Зачем инженеру продуктовое мышление? | Подкаст «Бэкенд расправил плечи»",
           "published_at": "2026-09-15T07:00:23Z",
-          "views": 6002,
-          "likes": 66,
+          "views": 6125,
+          "likes": 67,
           "comments": 12,
           "url": "https://www.youtube.com/watch?v=8IcZfZjvJQQ"
         },
@@ -238,7 +238,7 @@
           "id": "AMHFAMYZzIk",
           "title": "Процессы в QA: убрать нельзя пофиксить",
           "published_at": "2026-09-14T09:56:22Z",
-          "views": 1417,
+          "views": 1419,
           "likes": 14,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=AMHFAMYZzIk"
@@ -256,7 +256,7 @@
           "id": "3pV9TsqBxtw",
           "title": "2006 год, утро субботы | Lo-fi ambient · Russian trip to childhood",
           "published_at": "2026-09-12T13:12:21Z",
-          "views": 4941,
+          "views": 4943,
           "likes": 46,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=3pV9TsqBxtw"
@@ -283,7 +283,7 @@
           "id": "TTYEBWDrQoY",
           "title": "Стартап внутри Авито: как продукт и бизнес запускали новое направление с нуля",
           "published_at": "2026-09-11T11:00:18Z",
-          "views": 2796,
+          "views": 2825,
           "likes": 31,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=TTYEBWDrQoY"
@@ -319,7 +319,7 @@
           "id": "dhA5nvw9Zyk",
           "title": "Что я делегировала AI как тестировщик #avitotech",
           "published_at": "2026-09-04T12:00:33Z",
-          "views": 2614,
+          "views": 2615,
           "likes": 21,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=dhA5nvw9Zyk"
@@ -328,7 +328,7 @@
           "id": "tfdWJcOp30E",
           "title": "От аварии до аварии: Incident, Problem и Risk Management | «В SREду на кухне» | AvitoTech",
           "published_at": "2026-09-02T12:00:09Z",
-          "views": 2782,
+          "views": 2789,
           "likes": 17,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=tfdWJcOp30E"
@@ -355,7 +355,7 @@
           "id": "ekHHGYJcF64",
           "title": "Что произошло, когда мы раздали доступ к AI-агентам 100 разработчикам? #avitotech",
           "published_at": "2026-08-29T12:00:29Z",
-          "views": 3076,
+          "views": 3077,
           "likes": 64,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=ekHHGYJcF64"
@@ -373,7 +373,7 @@
           "id": "VA6mxWu3ePo",
           "title": "Доволен CEO",
           "published_at": "2026-08-27T11:30:26Z",
-          "views": 1793,
+          "views": 1794,
           "likes": 3,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=VA6mxWu3ePo"
@@ -382,7 +382,7 @@
           "id": "8w8dihUsaYo",
           "title": "Как Авито развивает свой центр качества? #avitotech",
           "published_at": "2026-08-25T11:30:30Z",
-          "views": 2795,
+          "views": 2800,
           "likes": 27,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=8w8dihUsaYo"
@@ -418,7 +418,7 @@
           "id": "mOQQVSnF2cM",
           "title": "Изучаем новинки Go 1.27 | avito.code",
           "published_at": "2026-08-20T10:00:38Z",
-          "views": 10038,
+          "views": 10096,
           "likes": 303,
           "comments": 28,
           "url": "https://www.youtube.com/watch?v=mOQQVSnF2cM"
@@ -427,7 +427,7 @@
           "id": "Y_7rKS_dRwY",
           "title": "QA-эксперт Avito о том, почему вход в IT через тестирование больше не работает",
           "published_at": "2026-08-19T09:02:07Z",
-          "views": 1491,
+          "views": 1492,
           "likes": 33,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=Y_7rKS_dRwY"
@@ -454,7 +454,7 @@
           "id": "y4Vf9Y1iU5o",
           "title": "Выпрямляем руки агентов: как сделать MCP удобными и действительно полезными — Павел Агалецкий",
           "published_at": "2026-08-15T10:00:04Z",
-          "views": 2039,
+          "views": 2045,
           "likes": 60,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=y4Vf9Y1iU5o"
@@ -472,7 +472,7 @@
           "id": "cZDS71EtOJE",
           "title": "Доволен CTO",
           "published_at": "2026-08-13T16:00:10Z",
-          "views": 765,
+          "views": 766,
           "likes": 7,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=cZDS71EtOJE"
@@ -490,7 +490,7 @@
           "id": "dqmGI58UUR8",
           "title": "FinOps в SRE: сколько стоит надёжность? | «В SREду на кухне» | AvitoTech",
           "published_at": "2026-08-12T12:34:45Z",
-          "views": 689,
+          "views": 696,
           "likes": 18,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=dqmGI58UUR8"
@@ -499,7 +499,7 @@
           "id": "CmLN9c3VJ4U",
           "title": "Сколько стоит оффбординг #avitotech #подкаст #тимлид #work  #productivity",
           "published_at": "2026-08-08T08:00:18Z",
-          "views": 21501,
+          "views": 21503,
           "likes": 108,
           "comments": 17,
           "url": "https://www.youtube.com/watch?v=CmLN9c3VJ4U"
@@ -508,7 +508,7 @@
           "id": "1d9BF2UZ7sg",
           "title": "Геймификация и Kubernetes",
           "published_at": "2026-08-07T12:00:36Z",
-          "views": 5843,
+          "views": 5845,
           "likes": 65,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=1d9BF2UZ7sg"
@@ -517,7 +517,7 @@
           "id": "MEXSidmbtFs",
           "title": "Хороший тон или ТК РФ #avitotech #подкаст #тимлид #work  #productivity",
           "published_at": "2026-08-05T21:00:13Z",
-          "views": 4020,
+          "views": 4023,
           "likes": 16,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=MEXSidmbtFs"
@@ -526,7 +526,7 @@
           "id": "YQPUWTlwD10",
           "title": "Атаки на GenAI-агентов: OWASP на практике — Николай Шуляев",
           "published_at": "2026-08-04T09:00:12Z",
-          "views": 700,
+          "views": 705,
           "likes": 24,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=YQPUWTlwD10"
@@ -544,7 +544,7 @@
           "id": "1LjSyrz0CAk",
           "title": "Эмоциональные полгода перед уходом #avitotech #подкаст #тимлид #work  #productivity",
           "published_at": "2026-08-02T08:00:03Z",
-          "views": 4119,
+          "views": 4120,
           "likes": 25,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=1LjSyrz0CAk"
@@ -580,7 +580,7 @@
           "id": "iL4mF-PJRAY",
           "title": "Разработка и тестирование MCP для внутренних агентных систем аналитики — Алексей Пахомов",
           "published_at": "2026-07-29T09:00:19Z",
-          "views": 1144,
+          "views": 1149,
           "likes": 28,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=iL4mF-PJRAY"
@@ -616,7 +616,7 @@
           "id": "yNaJ3aeLqc8",
           "title": "Kubernetes —  стандарт рынка?",
           "published_at": "2026-07-25T12:00:20Z",
-          "views": 6822,
+          "views": 6823,
           "likes": 36,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=yNaJ3aeLqc8"
@@ -643,7 +643,7 @@
           "id": "BhZ2ilR38_s",
           "title": "Kubernetes 2035: кто будет управлять инфраструктурой? | «В SREду на кухне» | AvitoTech",
           "published_at": "2026-07-22T12:00:36Z",
-          "views": 1512,
+          "views": 1525,
           "likes": 46,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=BhZ2ilR38_s"
@@ -661,9 +661,9 @@
           "id": "EBPGiG9ddKQ",
           "title": "Spec-Driven Development: теория, инструменты, практика — Александр Шаповалов",
           "published_at": "2026-07-21T09:00:17Z",
-          "views": 32066,
-          "likes": 588,
-          "comments": 47,
+          "views": 33219,
+          "likes": 603,
+          "comments": 49,
           "url": "https://www.youtube.com/watch?v=EBPGiG9ddKQ"
         },
         {
@@ -706,16 +706,16 @@
           "id": "s3MEDuXtEa8",
           "title": "Когда сотрудник уходит: чек-лист для тех, кто остаётся | Подкаст «Свободный слот»",
           "published_at": "2026-07-16T09:00:26Z",
-          "views": 2088,
-          "likes": 59,
-          "comments": 4,
+          "views": 2115,
+          "likes": 60,
+          "comments": 5,
           "url": "https://www.youtube.com/watch?v=s3MEDuXtEa8"
         },
         {
           "id": "vezEx9rJG6o",
           "title": "Ушёл из Яндекса в Авито. СТО Авито Товары про свою миссию в айти.",
           "published_at": "2026-07-15T13:15:07Z",
-          "views": 1129,
+          "views": 1132,
           "likes": 22,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=vezEx9rJG6o"
@@ -742,7 +742,7 @@
           "id": "139y1Bll57g",
           "title": "System Design валит кандидатов на собеседованиях  #avitotech",
           "published_at": "2026-07-09T12:02:06Z",
-          "views": 4459,
+          "views": 4465,
           "likes": 48,
           "comments": 6,
           "url": "https://www.youtube.com/watch?v=139y1Bll57g"
@@ -760,7 +760,7 @@
           "id": "i6MeavIJTwk",
           "title": "Из логотипа в линейку предметов для дома | Avito Design Team",
           "published_at": "2026-07-08T15:00:10Z",
-          "views": 847,
+          "views": 856,
           "likes": 14,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=i6MeavIJTwk"
@@ -796,9 +796,9 @@
           "id": "MKNg7gwnUX0",
           "title": "System Design на собеседовании: ошибки, которые тебя топят",
           "published_at": "2026-07-03T12:00:20Z",
-          "views": 69233,
-          "likes": 1775,
-          "comments": 299,
+          "views": 70896,
+          "likes": 1802,
+          "comments": 301,
           "url": "https://www.youtube.com/watch?v=MKNg7gwnUX0"
         },
         {
@@ -814,7 +814,7 @@
           "id": "Y51N_H2fZS0",
           "title": "Мы узнали, о чем думают топы в IT прямо сейчас | Подкаст «Свободный слот»",
           "published_at": "2026-07-02T15:55:15Z",
-          "views": 1995,
+          "views": 2005,
           "likes": 44,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=Y51N_H2fZS0"
@@ -823,7 +823,7 @@
           "id": "R23FjSp8Z-A",
           "title": "Что такое релизы? И причем тут Feature Flags, Canary и Rollback? | «В SREду на кухне» | AvitoTech",
           "published_at": "2026-07-01T12:00:06Z",
-          "views": 1677,
+          "views": 1686,
           "likes": 43,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=R23FjSp8Z-A"
@@ -871,7 +871,7 @@
       "match_candidates": null,
       "subscribers": 16800,
       "subscribers_hidden": false,
-      "channel_total_videos": 352,
+      "channel_total_videos": 354,
       "q3_videos": 0,
       "q3_views_total": 0,
       "q3_views_average": null,
@@ -890,18 +890,18 @@
       "match_score": 1,
       "match_method": "handle",
       "match_candidates": null,
-      "subscribers": 16800,
+      "subscribers": 16900,
       "subscribers_hidden": false,
-      "channel_total_videos": 623,
+      "channel_total_videos": 640,
       "q3_videos": 103,
-      "q3_views_total": 162694,
-      "q3_views_average": 1579.5533980582525,
-      "q3_views_median": 1255,
+      "q3_views_total": 163193,
+      "q3_views_average": 1584.3980582524273,
+      "q3_views_median": 1257,
       "top_video": {
         "id": "APVFepbSKs8",
         "title": "Лекция Сергея Жмылёва и Дениса Довженко о языке C и системном программировании",
         "published_at": "2026-09-26T08:00:06Z",
-        "views": 17576,
+        "views": 17614,
         "likes": null,
         "comments": 37,
         "url": "https://www.youtube.com/watch?v=APVFepbSKs8"
@@ -920,7 +920,7 @@
           "id": "qZnObL-dXt0",
           "title": "От мусоровоза до процессора: как предыдущий опыт помогает решать новые инженерные задачи",
           "published_at": "2026-09-30T08:00:10Z",
-          "views": 4583,
+          "views": 4619,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=qZnObL-dXt0"
@@ -929,7 +929,7 @@
           "id": "du7KYfXVly4",
           "title": "Бесплатные токены: отработка ТЗ на локальной модели",
           "published_at": "2026-09-29T05:30:25Z",
-          "views": 1738,
+          "views": 1743,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=du7KYfXVly4"
@@ -938,7 +938,7 @@
           "id": "aAAsUUzJOHo",
           "title": "Что такое краевой искусственный интеллект",
           "published_at": "2026-09-28T05:45:22Z",
-          "views": 1787,
+          "views": 1792,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=aAAsUUzJOHo"
@@ -947,7 +947,7 @@
           "id": "cC3TGOg0CLQ",
           "title": "Умножьте 18 на 28: конвейеризация на пальцах",
           "published_at": "2026-09-27T09:15:05Z",
-          "views": 421,
+          "views": 422,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=cC3TGOg0CLQ"
@@ -956,7 +956,7 @@
           "id": "_a_eY5zUYVs",
           "title": "Когда нужна ПЛИС, а когда хватит микроконтроллера",
           "published_at": "2026-09-26T08:45:01Z",
-          "views": 2046,
+          "views": 2075,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=_a_eY5zUYVs"
@@ -965,7 +965,7 @@
           "id": "APVFepbSKs8",
           "title": "Лекция Сергея Жмылёва и Дениса Довженко о языке C и системном программировании",
           "published_at": "2026-09-26T08:00:06Z",
-          "views": 17576,
+          "views": 17614,
           "likes": null,
           "comments": 37,
           "url": "https://www.youtube.com/watch?v=APVFepbSKs8"
@@ -974,7 +974,7 @@
           "id": "RKD62N6YyHQ",
           "title": "Нейросеть-триггер прямо в ПЛИС",
           "published_at": "2026-09-25T06:45:09Z",
-          "views": 919,
+          "views": 925,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=RKD62N6YyHQ"
@@ -983,7 +983,7 @@
           "id": "9ox72-BZ0Sg",
           "title": "Будущее связи: от интернета вещей к интернету ощущений",
           "published_at": "2026-09-24T15:56:04Z",
-          "views": 1277,
+          "views": 1278,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=9ox72-BZ0Sg"
@@ -992,7 +992,7 @@
           "id": "GeF94KG47Hw",
           "title": "Почему ваши навыки обнулятся через 7 лет?",
           "published_at": "2026-09-23T16:01:27Z",
-          "views": 403,
+          "views": 404,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=GeF94KG47Hw"
@@ -1010,7 +1010,7 @@
           "id": "dVPh8iF1h14",
           "title": "Антенна — символ нашей цивилизации",
           "published_at": "2026-09-21T15:45:19Z",
-          "views": 667,
+          "views": 668,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=dVPh8iF1h14"
@@ -1019,7 +1019,7 @@
           "id": "PMool366exw",
           "title": "Промышленная асинхронность: опыт внедрения C++20 корутин в сервисы KvadraOS — Илья Клементьев, YADRO",
           "published_at": "2026-09-21T07:17:07Z",
-          "views": 1235,
+          "views": 1246,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=PMool366exw"
@@ -1028,7 +1028,7 @@
           "id": "SoI631dRc-k",
           "title": "Корутины в продакшене: как перевести движущийся поезд на асфальт — Алексей Макареня, Kaspersky Lab",
           "published_at": "2026-09-21T07:11:09Z",
-          "views": 1523,
+          "views": 1533,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=SoI631dRc-k"
@@ -1037,7 +1037,7 @@
           "id": "5qaREONmj1o",
           "title": "Почему тёмная тема реально продлевает жизнь аккумулятора?",
           "published_at": "2026-09-20T07:15:02Z",
-          "views": 2027,
+          "views": 2028,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=5qaREONmj1o"
@@ -1055,7 +1055,7 @@
           "id": "VJbt7RCDDqY",
           "title": "Лекция Алексея Ганицева: как мобильная связь изменила нашу жизнь — от GSM до 6G",
           "published_at": "2026-09-18T13:06:07Z",
-          "views": 2999,
+          "views": 3016,
           "likes": null,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=VJbt7RCDDqY"
@@ -1082,7 +1082,7 @@
           "id": "m2Z663jnaOY",
           "title": "Как избежать split-brain в задачах на Postgres",
           "published_at": "2026-09-16T07:15:03Z",
-          "views": 446,
+          "views": 447,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=m2Z663jnaOY"
@@ -1100,7 +1100,7 @@
           "id": "xnPu-qOzMBo",
           "title": "Как ускорить работу с очередями в Postgres в 4 раза",
           "published_at": "2026-09-14T07:30:22Z",
-          "views": 1550,
+          "views": 1553,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=xnPu-qOzMBo"
@@ -1109,7 +1109,7 @@
           "id": "5CJvVFO7PiA",
           "title": "Как 3D-печать создала целую индустрию?",
           "published_at": "2026-09-13T07:10:25Z",
-          "views": 1151,
+          "views": 1153,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=5CJvVFO7PiA"
@@ -1118,7 +1118,7 @@
           "id": "GhMGTxrAD4I",
           "title": "Можно ли управлять протезом так же естественно, как собственной рукой?",
           "published_at": "2026-09-12T07:06:10Z",
-          "views": 1097,
+          "views": 1098,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=GhMGTxrAD4I"
@@ -1136,7 +1136,7 @@
           "id": "joi_n7F-_jg",
           "title": "Запуск нейросетей на ПЛИС. Краевой ИИ. Академическая деятельность.",
           "published_at": "2026-09-11T14:30:06Z",
-          "views": 7094,
+          "views": 7150,
           "likes": null,
           "comments": 20,
           "url": "https://www.youtube.com/watch?v=joi_n7F-_jg"
@@ -1145,7 +1145,7 @@
           "id": "vEKI8fD-_Ck",
           "title": "YADRO ✕ C++ Russia встреча С++ сообщества 2026 | Москва | 10.09.2026 |",
           "published_at": "2026-09-11T07:01:36Z",
-          "views": 2636,
+          "views": 2651,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=vEKI8fD-_Ck"
@@ -1154,7 +1154,7 @@
           "id": "c_1__ZiD7zw",
           "title": "Почему ИИ никогда не заменит инженера?",
           "published_at": "2026-09-10T15:57:30Z",
-          "views": 2541,
+          "views": 2543,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=c_1__ZiD7zw"
@@ -1163,7 +1163,7 @@
           "id": "_t80rWSVVuk",
           "title": "Как нейросети оживляют протезы",
           "published_at": "2026-09-09T16:07:04Z",
-          "views": 582,
+          "views": 583,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=_t80rWSVVuk"
@@ -1181,7 +1181,7 @@
           "id": "56iAXmXQ5VQ",
           "title": "Протезы с Wi-Fi и оплатой: как люди становятся киборгами",
           "published_at": "2026-09-07T15:47:39Z",
-          "views": 1190,
+          "views": 1191,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=56iAXmXQ5VQ"
@@ -1190,7 +1190,7 @@
           "id": "EI2tvK4sQHo",
           "title": "Почему робототехника? Выбор профессии и суровая реальность вуза",
           "published_at": "2026-09-06T07:30:34Z",
-          "views": 1220,
+          "views": 1233,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=EI2tvK4sQHo"
@@ -1208,7 +1208,7 @@
           "id": "WTS0489EBac",
           "title": "Почему стыд за первый продукт — это хорошо?",
           "published_at": "2026-09-04T15:11:27Z",
-          "views": 1158,
+          "views": 1159,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=WTS0489EBac"
@@ -1235,7 +1235,7 @@
           "id": "I_Vg7Kog5TE",
           "title": "Разгоняем: кто из инженеров нужен, чтобы разработать чип?",
           "published_at": "2026-09-01T14:00:06Z",
-          "views": 3244,
+          "views": 3257,
           "likes": null,
           "comments": 9,
           "url": "https://www.youtube.com/watch?v=I_Vg7Kog5TE"
@@ -1244,7 +1244,7 @@
           "id": "WpmtYJvBhTg",
           "title": "Почему ошибку проще искать в QEMU, чем на ПЛИС",
           "published_at": "2026-09-01T05:15:01Z",
-          "views": 1449,
+          "views": 1451,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=WpmtYJvBhTg"
@@ -1262,7 +1262,7 @@
           "id": "bowkEk83LX8",
           "title": "Почему в QEMU не поймать баги с кешами",
           "published_at": "2026-08-30T07:45:04Z",
-          "views": 1348,
+          "views": 1352,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=bowkEk83LX8"
@@ -1271,7 +1271,7 @@
           "id": "iuoGjnfVJG8",
           "title": "Как инженеры-конструкторы проектируют СХД",
           "published_at": "2026-08-29T09:26:51Z",
-          "views": 1736,
+          "views": 1739,
           "likes": null,
           "comments": 6,
           "url": "https://www.youtube.com/watch?v=iuoGjnfVJG8"
@@ -1280,7 +1280,7 @@
           "id": "TF-jDd06rVQ",
           "title": "Что такое банан-газ",
           "published_at": "2026-08-29T07:45:28Z",
-          "views": 1699,
+          "views": 1700,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=TF-jDd06rVQ"
@@ -1289,7 +1289,7 @@
           "id": "pGAUJW0SYGc",
           "title": "Функциональные симуляторы: использование, точность, скорость.Симулятор QEMU.TCG engine",
           "published_at": "2026-08-28T14:30:16Z",
-          "views": 6397,
+          "views": 6424,
           "likes": null,
           "comments": 7,
           "url": "https://www.youtube.com/watch?v=pGAUJW0SYGc"
@@ -1307,7 +1307,7 @@
           "id": "PWOkzIucX3s",
           "title": "Кодогенерация: как ускорить разработку",
           "published_at": "2026-08-27T07:15:11Z",
-          "views": 1209,
+          "views": 1213,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=PWOkzIucX3s"
@@ -1352,7 +1352,7 @@
           "id": "jXeUJ767tj0",
           "title": "От бионических протезов до межзвёздных полётов: путь инженера-робототехника.",
           "published_at": "2026-08-22T08:00:06Z",
-          "views": 1820,
+          "views": 1852,
           "likes": null,
           "comments": 6,
           "url": "https://www.youtube.com/watch?v=jXeUJ767tj0"
@@ -1370,7 +1370,7 @@
           "id": "AtYWH1NAn1M",
           "title": "Что такое аритмия простыми словами?",
           "published_at": "2026-08-21T15:47:53Z",
-          "views": 914,
+          "views": 918,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=AtYWH1NAn1M"
@@ -1379,7 +1379,7 @@
           "id": "4ztignfOl3E",
           "title": "Почему кардиологи боятся за пациентов с искусственным сердцем?",
           "published_at": "2026-08-20T17:13:24Z",
-          "views": 873,
+          "views": 874,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=4ztignfOl3E"
@@ -1388,7 +1388,7 @@
           "id": "_8c4AbT4v1o",
           "title": "Почему нельзя просто подсадить стволовые клетки?",
           "published_at": "2026-08-19T17:49:55Z",
-          "views": 589,
+          "views": 590,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=_8c4AbT4v1o"
@@ -1424,7 +1424,7 @@
           "id": "-oJaH77XTaA",
           "title": "Сердце как инженерная задача: искусственное сердце vs тканевая инженерия. Лекция Валерии Цвелой",
           "published_at": "2026-08-15T07:30:04Z",
-          "views": 520,
+          "views": 527,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=-oJaH77XTaA"
@@ -1451,7 +1451,7 @@
           "id": "sJMZHbobjjk",
           "title": "Кто такой инженер-верификатор и почему без него не обойтись?",
           "published_at": "2026-08-07T16:23:41Z",
-          "views": 1703,
+          "views": 1704,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=sJMZHbobjjk"
@@ -1460,7 +1460,7 @@
           "id": "3WHyazI6ho8",
           "title": "Проблемы с обновлениями upstream-версий",
           "published_at": "2026-08-05T06:45:32Z",
-          "views": 1081,
+          "views": 1083,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=3WHyazI6ho8"
@@ -1469,7 +1469,7 @@
           "id": "AbfTY9-zHs4",
           "title": "Сходство AOSP и Linux",
           "published_at": "2026-08-04T16:15:39Z",
-          "views": 702,
+          "views": 707,
           "likes": null,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=AbfTY9-zHs4"
@@ -1478,7 +1478,7 @@
           "id": "gRr-GgcglPY",
           "title": "Зачем нужен HDMI CEC",
           "published_at": "2026-08-03T05:45:06Z",
-          "views": 1919,
+          "views": 1931,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=gRr-GgcglPY"
@@ -1496,7 +1496,7 @@
           "id": "bMcNUyXno1w",
           "title": "Что определяет выбор программы для сбора прошивок в реальной работе",
           "published_at": "2026-08-01T08:00:25Z",
-          "views": 1255,
+          "views": 1257,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=bMcNUyXno1w"
@@ -1514,7 +1514,7 @@
           "id": "DgNQ2DwiXSU",
           "title": "AOSP / Разработка прошивок / Russian Linux Kernel Community",
           "published_at": "2026-07-31T14:00:06Z",
-          "views": 2622,
+          "views": 2632,
           "likes": null,
           "comments": 7,
           "url": "https://www.youtube.com/watch?v=DgNQ2DwiXSU"
@@ -1523,7 +1523,7 @@
           "id": "FINXdB6aQQE",
           "title": "Почему верификаторы — редкие и ценные специалисты в IT?",
           "published_at": "2026-07-30T16:23:39Z",
-          "views": 2602,
+          "views": 2603,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=FINXdB6aQQE"
@@ -1532,7 +1532,7 @@
           "id": "hqNIjgzHRyg",
           "title": "YADRO х Postgres Pro встреча Go-сообщества 2026 | Москва | 23.07.2026 |",
           "published_at": "2026-07-30T14:06:14Z",
-          "views": 553,
+          "views": 558,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=hqNIjgzHRyg"
@@ -1541,7 +1541,7 @@
           "id": "fx1PXHW19Rk",
           "title": "От Python к Go: не бойтесь переписывать готовые решения - Иван Локк, YADRO",
           "published_at": "2026-07-30T14:00:09Z",
-          "views": 352,
+          "views": 360,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=fx1PXHW19Rk"
@@ -1550,7 +1550,7 @@
           "id": "2QCYevEYSsY",
           "title": "Построение пулов и очередей задач на базе Postgres - Владислад Сидорин, Postgres Professional",
           "published_at": "2026-07-30T13:59:15Z",
-          "views": 347,
+          "views": 353,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=2QCYevEYSsY"
@@ -1568,7 +1568,7 @@
           "id": "jiZDngWWmlE",
           "title": "Совет, который спасет ваш карьерный шанс",
           "published_at": "2026-07-28T17:00:09Z",
-          "views": 1404,
+          "views": 1405,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=jiZDngWWmlE"
@@ -1577,7 +1577,7 @@
           "id": "Q1-xl0drAGU",
           "title": "После двух лет работы я не чувствовал себя сильным инженером",
           "published_at": "2026-07-27T10:00:16Z",
-          "views": 1879,
+          "views": 1881,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=Q1-xl0drAGU"
@@ -1586,7 +1586,7 @@
           "id": "R-tPiS8Buis",
           "title": "Нужно ли работать строго по той специальности, которая написана в дипломе?",
           "published_at": "2026-07-26T16:00:25Z",
-          "views": 907,
+          "views": 910,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=R-tPiS8Buis"
@@ -1595,7 +1595,7 @@
           "id": "SiA5yotDvyc",
           "title": "Где получить образование верификатора?",
           "published_at": "2026-07-25T09:00:30Z",
-          "views": 1823,
+          "views": 1824,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=SiA5yotDvyc"
@@ -1613,7 +1613,7 @@
           "id": "wXNdBDwYGnU",
           "title": "Как попасть в профессию, которой почти не учат в вузах, — история инженера-верификатора",
           "published_at": "2026-07-24T14:00:06Z",
-          "views": 1328,
+          "views": 1344,
           "likes": null,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=wXNdBDwYGnU"
@@ -1631,7 +1631,7 @@
           "id": "f7eeRL4soMA",
           "title": "Откуда берутся электроны?",
           "published_at": "2026-07-22T14:02:26Z",
-          "views": 1325,
+          "views": 1326,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=f7eeRL4soMA"
@@ -1649,7 +1649,7 @@
           "id": "DpfAP2xRYCU",
           "title": "Чёрные дыры, ЦЕРН и мифы об ускорителях",
           "published_at": "2026-07-20T14:09:21Z",
-          "views": 1656,
+          "views": 1660,
           "likes": null,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=DpfAP2xRYCU"
@@ -1676,7 +1676,7 @@
           "id": "YqszU6NbwBo",
           "title": "Зачем нам ЦЕРН, если есть СКИФ?",
           "published_at": "2026-07-17T16:45:01Z",
-          "views": 1569,
+          "views": 1572,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=YqszU6NbwBo"
@@ -1685,7 +1685,7 @@
           "id": "jQt9gSgXnOU",
           "title": "СКИФ в Новосибирске: что это и зачем нужен новый синхротрон. Лекция Дарьи Дороховой.",
           "published_at": "2026-07-17T14:22:01Z",
-          "views": 1425,
+          "views": 1464,
           "likes": null,
           "comments": 16,
           "url": "https://www.youtube.com/watch?v=jQt9gSgXnOU"
@@ -1712,7 +1712,7 @@
           "id": "tQv1a9xb5PY",
           "title": "Как инженер создал первый армянский спутник",
           "published_at": "2026-07-15T14:06:09Z",
-          "views": 1941,
+          "views": 1944,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=tQv1a9xb5PY"
@@ -1730,7 +1730,7 @@
           "id": "E8NMj88BZP0",
           "title": "Видит ли человек пиксели через имплант в мозге?",
           "published_at": "2026-07-13T14:03:38Z",
-          "views": 159,
+          "views": 162,
           "likes": null,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=E8NMj88BZP0"
@@ -1784,7 +1784,7 @@
           "id": "iexrHWZUomY",
           "title": "Типичные проблемы, выявляемые при верификации кеша",
           "published_at": "2026-07-06T15:45:52Z",
-          "views": 1117,
+          "views": 1118,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=iexrHWZUomY"
@@ -1793,7 +1793,7 @@
           "id": "jzck9QeTmBc",
           "title": "Почему врачи и инженеры говорят на разных языках",
           "published_at": "2026-07-05T07:06:36Z",
-          "views": 1593,
+          "views": 1599,
           "likes": null,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=jzck9QeTmBc"
@@ -1811,7 +1811,7 @@
           "id": "cLNZwAW7T_4",
           "title": "Когерентность. Автоматизация. Искусственный интеллект для RTL и верификации.",
           "published_at": "2026-07-03T15:15:06Z",
-          "views": 1353,
+          "views": 1360,
           "likes": null,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=cLNZwAW7T_4"
@@ -1849,17 +1849,17 @@
       "match_candidates": null,
       "subscribers": 39800,
       "subscribers_hidden": false,
-      "channel_total_videos": 590,
+      "channel_total_videos": 593,
       "q3_videos": 53,
-      "q3_views_total": 258711,
-      "q3_views_average": 4881.33962264151,
-      "q3_views_median": 1585,
+      "q3_views_total": 258960,
+      "q3_views_average": 4886.037735849057,
+      "q3_views_median": 1588,
       "top_video": {
         "id": "-sKTjdBEYyA",
         "title": "Как мы новый голос навигатора записывали 👀",
         "published_at": "2026-08-10T05:28:04Z",
-        "views": 62905,
-        "likes": 653,
+        "views": 62950,
+        "likes": 654,
         "comments": 18,
         "url": "https://www.youtube.com/watch?v=-sKTjdBEYyA"
       },
@@ -1868,7 +1868,7 @@
           "id": "xhGbnRtcids",
           "title": "Если вы тоже бежали в тот день — расскажите, как всё прошло 💚",
           "published_at": "2026-09-30T08:47:06Z",
-          "views": 826,
+          "views": 827,
           "likes": 12,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=xhGbnRtcids"
@@ -1877,7 +1877,7 @@
           "id": "L3T1SYXF7Fo",
           "title": "Скиньте тому, кто машина кормить 👀",
           "published_at": "2026-09-18T12:13:53Z",
-          "views": 1428,
+          "views": 1432,
           "likes": 13,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=L3T1SYXF7Fo"
@@ -1886,7 +1886,7 @@
           "id": "Q2mg8bW9zfs",
           "title": "16 сентября 2026 г.",
           "published_at": "2026-09-16T15:03:22Z",
-          "views": 2672,
+          "views": 2676,
           "likes": 32,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=Q2mg8bW9zfs"
@@ -1895,7 +1895,7 @@
           "id": "Awp6xrkeMXQ",
           "title": "16 сентября 2026 г.",
           "published_at": "2026-09-16T12:17:42Z",
-          "views": 125,
+          "views": 126,
           "likes": 1,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=Awp6xrkeMXQ"
@@ -1904,7 +1904,7 @@
           "id": "ZqQdjAa24qo",
           "title": "Отправляйте тому, с кем бы повторили маршрут",
           "published_at": "2026-09-11T13:25:46Z",
-          "views": 14315,
+          "views": 14325,
           "likes": 308,
           "comments": 13,
           "url": "https://www.youtube.com/watch?v=ZqQdjAa24qo"
@@ -1931,7 +1931,7 @@
           "id": "igjgAKEZPH0",
           "title": "Мы сделали трек с озвучкой Бурунова — забирайте и используйте в своих роликах 💚",
           "published_at": "2026-09-08T12:43:15Z",
-          "views": 3453,
+          "views": 3467,
           "likes": 60,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=igjgAKEZPH0"
@@ -1949,7 +1949,7 @@
           "id": "mPUsmYPUxbQ",
           "title": "5 сентября 2026 г.",
           "published_at": "2026-09-05T09:51:58Z",
-          "views": 1399,
+          "views": 1400,
           "likes": 7,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=mPUsmYPUxbQ"
@@ -1958,7 +1958,7 @@
           "id": "gDkZLBS6Vrg",
           "title": "3 сентября 2026 г.",
           "published_at": "2026-09-03T14:24:08Z",
-          "views": 1464,
+          "views": 1465,
           "likes": 25,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=gDkZLBS6Vrg"
@@ -1967,7 +1967,7 @@
           "id": "jYyuj86iFYo",
           "title": "1 сентября 2026 г.",
           "published_at": "2026-09-01T14:20:20Z",
-          "views": 744,
+          "views": 745,
           "likes": 19,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=jYyuj86iFYo"
@@ -2012,7 +2012,7 @@
           "id": "CBW40pEuUCU",
           "title": "24 августа 2026 г.",
           "published_at": "2026-08-24T15:05:09Z",
-          "views": 1585,
+          "views": 1588,
           "likes": 19,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=CBW40pEuUCU"
@@ -2021,7 +2021,7 @@
           "id": "0SkHAhy_PyA",
           "title": "Любим, когда навигатор говорит так, что ему хочется ответить💚 Включили бы такую озвучку?",
           "published_at": "2026-08-18T14:51:15Z",
-          "views": 5382,
+          "views": 5388,
           "likes": 161,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=0SkHAhy_PyA"
@@ -2039,7 +2039,7 @@
           "id": "IU6nuisEKZ8",
           "title": "Голос Сергея Бурунова — уже в 2ГИС. С ним дорога до Оскара была бы быстрее. Да, Лео?",
           "published_at": "2026-08-12T14:08:46Z",
-          "views": 11674,
+          "views": 11684,
           "likes": 56,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=IU6nuisEKZ8"
@@ -2048,7 +2048,7 @@
           "id": "xuoVYvGuoE4",
           "title": "Он не только на экранах, но ещё и во всех навигаторах страны. Уже включали голос Сергея Бурунова?",
           "published_at": "2026-08-12T14:07:38Z",
-          "views": 30923,
+          "views": 30931,
           "likes": 97,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=xuoVYvGuoE4"
@@ -2057,7 +2057,7 @@
           "id": "JfMOzIhXIeo",
           "title": "Зовём в комментарии делиться мистическими историями о местах в своих городах 👇",
           "published_at": "2026-08-10T13:15:42Z",
-          "views": 2040,
+          "views": 2041,
           "likes": 28,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=JfMOzIhXIeo"
@@ -2066,7 +2066,7 @@
           "id": "E3zkpMauVF8",
           "title": "Доезжайте туда, куда собирались, и пусть в пути будет чуть веселее 💚",
           "published_at": "2026-08-10T05:29:20Z",
-          "views": 6481,
+          "views": 6483,
           "likes": 102,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=E3zkpMauVF8"
@@ -2075,8 +2075,8 @@
           "id": "-sKTjdBEYyA",
           "title": "Как мы новый голос навигатора записывали 👀",
           "published_at": "2026-08-10T05:28:04Z",
-          "views": 62905,
-          "likes": 653,
+          "views": 62950,
+          "likes": 654,
           "comments": 18,
           "url": "https://www.youtube.com/watch?v=-sKTjdBEYyA"
         },
@@ -2093,7 +2093,7 @@
           "id": "3eqvmyCzECw",
           "title": "Откуда карты знают, сколько выходов и кафе в самом большом аэропорту страны? Смотрите в ролике 👀",
           "published_at": "2026-08-06T12:36:49Z",
-          "views": 2339,
+          "views": 2351,
           "likes": 39,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=3eqvmyCzECw"
@@ -2111,7 +2111,7 @@
           "id": "sE31wxW5Vlw",
           "title": "Нашептали вам тут загадку. Ответ на неё ищите в профиле 2ГИС 👀",
           "published_at": "2026-08-05T09:48:09Z",
-          "views": 1021,
+          "views": 1024,
           "likes": 11,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=sE31wxW5Vlw"
@@ -2120,7 +2120,7 @@
           "id": "_HWIdstgMM0",
           "title": "Новый голос уже во всех навигаторах страны. А кто в главных ролях — смотрите в профиле 2ГИС 👀",
           "published_at": "2026-08-05T09:45:57Z",
-          "views": 2093,
+          "views": 2100,
           "likes": 15,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=_HWIdstgMM0"
@@ -2129,8 +2129,8 @@
           "id": "AOq9Es3BtAg",
           "title": "Новый голос навигатора 2ГИС — Сергей Бурунов. Стройте с ним маршруты и делитесь впечатлениями👇",
           "published_at": "2026-08-04T09:41:13Z",
-          "views": 8379,
-          "likes": 130,
+          "views": 8439,
+          "likes": 131,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=AOq9Es3BtAg"
         },
@@ -2165,7 +2165,7 @@
           "id": "0POFHjJmTgI",
           "title": "Лайк, если скучаете по этому времени 🥹",
           "published_at": "2026-07-30T13:51:09Z",
-          "views": 1635,
+          "views": 1636,
           "likes": 34,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=0POFHjJmTgI"
@@ -2174,7 +2174,7 @@
           "id": "5XuP4PoUwcU",
           "title": "Даже если связь пропадёт — маршрут останется. Уже пробовали «Шаг за шагом» в 2ГИС?",
           "published_at": "2026-07-29T18:03:09Z",
-          "views": 1407,
+          "views": 1409,
           "likes": 33,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=5XuP4PoUwcU"
@@ -2183,7 +2183,7 @@
           "id": "fiZET46ZiNI",
           "title": "Всего пара движений и план готов 😉",
           "published_at": "2026-07-24T18:21:20Z",
-          "views": 1894,
+          "views": 1897,
           "likes": 4,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=fiZET46ZiNI"
@@ -2210,7 +2210,7 @@
           "id": "dYZeEHpP7pY",
           "title": "Уже во всех телефонах страны (и не только). Карта бензина 2ГИС 💚",
           "published_at": "2026-07-17T13:55:43Z",
-          "views": 1857,
+          "views": 1871,
           "likes": 8,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=dYZeEHpP7pY"
@@ -2219,7 +2219,7 @@
           "id": "SzGq0npQwfY",
           "title": "Где бензин? Теперь видно в 2ГИС. Отправляйте тому, кто за рулём 📍",
           "published_at": "2026-07-16T08:16:24Z",
-          "views": 1560,
+          "views": 1565,
           "likes": 22,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=SzGq0npQwfY"
@@ -2228,7 +2228,7 @@
           "id": "e0uHEuUKKlQ",
           "title": "Найти выход просто, если открыть 2ГИС 😉",
           "published_at": "2026-07-14T08:16:41Z",
-          "views": 2114,
+          "views": 2118,
           "likes": 28,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=e0uHEuUKKlQ"
@@ -2237,7 +2237,7 @@
           "id": "vVr-wfthEME",
           "title": "Поделитесь с теми, кому это важно 😉",
           "published_at": "2026-07-13T15:40:40Z",
-          "views": 861,
+          "views": 862,
           "likes": 32,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=vVr-wfthEME"
@@ -2264,7 +2264,7 @@
           "id": "HE1hL5wWxp4",
           "title": "Как вам челлендж: от Московских ворот до Невского — без единой остановки? Повторили бы?",
           "published_at": "2026-07-10T14:30:57Z",
-          "views": 12976,
+          "views": 12979,
           "likes": 57,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=HE1hL5wWxp4"
@@ -2273,7 +2273,7 @@
           "id": "fK_HNsDPJpA",
           "title": "Передавайте геймерам по секрету 🤫",
           "published_at": "2026-07-08T15:05:51Z",
-          "views": 1515,
+          "views": 1517,
           "likes": 25,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=fK_HNsDPJpA"
@@ -2291,7 +2291,7 @@
           "id": "YHMnMRd8CXU",
           "title": "Та самая музыка, тот самый голос. Помните? Ищите оживших животных на картах в 2ГИС 👀",
           "published_at": "2026-07-07T10:33:18Z",
-          "views": 1137,
+          "views": 1152,
           "likes": 17,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=YHMnMRd8CXU"
@@ -2318,7 +2318,7 @@
           "id": "_yPa2xrPSCM",
           "title": "В 16 зоопарках России теперь оживают животные. Нашли в своём городе? 😉",
           "published_at": "2026-07-03T14:30:06Z",
-          "views": 1675,
+          "views": 1679,
           "likes": 13,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=_yPa2xrPSCM"
@@ -2336,7 +2336,7 @@
           "id": "I4z8gMUsE8o",
           "title": "Ищите билетики на пледы с картой Москвы в новом книжном «Озеро» 😉",
           "published_at": "2026-07-01T15:57:21Z",
-          "views": 1068,
+          "views": 1069,
           "likes": 15,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=I4z8gMUsE8o"
@@ -2358,14 +2358,14 @@
       "subscribers_hidden": false,
       "channel_total_videos": 688,
       "q3_videos": 16,
-      "q3_views_total": 12090,
-      "q3_views_average": 755.625,
-      "q3_views_median": 845,
+      "q3_views_total": 12108,
+      "q3_views_average": 756.75,
+      "q3_views_median": 847,
       "top_video": {
         "id": "mb9A6Y3NoZw",
         "title": "Бэкендер 10 из 10!",
         "published_at": "2026-07-10T07:00:12Z",
-        "views": 1491,
+        "views": 1492,
         "likes": 9,
         "comments": 0,
         "url": "https://www.youtube.com/watch?v=mb9A6Y3NoZw"
@@ -2375,7 +2375,7 @@
           "id": "0VZta68VL8w",
           "title": "Как мы автоматизировали создание Troubleshooting Guide с помощью LLM",
           "published_at": "2026-09-04T11:51:28Z",
-          "views": 308,
+          "views": 309,
           "likes": 1,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=0VZta68VL8w"
@@ -2393,8 +2393,8 @@
           "id": "rbyCXdo5yFo",
           "title": "Исследования руками дизайнера: что делегировать и стоит ли это вообще делать",
           "published_at": "2026-08-04T11:32:04Z",
-          "views": 325,
-          "likes": 7,
+          "views": 330,
+          "likes": 8,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=rbyCXdo5yFo"
         },
@@ -2420,7 +2420,7 @@
           "id": "FKlZ9KdvFj8",
           "title": "Как исследования становятся силой в продукте",
           "published_at": "2026-08-04T11:24:31Z",
-          "views": 141,
+          "views": 146,
           "likes": 3,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=FKlZ9KdvFj8"
@@ -2438,7 +2438,7 @@
           "id": "OI3N2Dx9gpU",
           "title": "Сережа в этом году сгонял на #Синтез2026 (Merge 2026) делился экспертизой и узнавал про опыт других",
           "published_at": "2026-07-24T07:00:31Z",
-          "views": 773,
+          "views": 776,
           "likes": 3,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=OI3N2Dx9gpU"
@@ -2447,7 +2447,7 @@
           "id": "3aHFkEMCgD8",
           "title": "Сережа в этом году сгонял на #Синтез2026 (Merge 2026) делился экспертизой и узнавал про опыт других",
           "published_at": "2026-07-22T07:00:12Z",
-          "views": 1225,
+          "views": 1226,
           "likes": 6,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=3aHFkEMCgD8"
@@ -2456,7 +2456,7 @@
           "id": "lOnYUq8ndRQ",
           "title": "Сережа в этом году сгонял на #Синтез2026 (Merge 2026) делился экспертизой и узнавал про опыт других",
           "published_at": "2026-07-20T07:00:03Z",
-          "views": 917,
+          "views": 918,
           "likes": 2,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=lOnYUq8ndRQ"
@@ -2474,7 +2474,7 @@
           "id": "mb9A6Y3NoZw",
           "title": "Бэкендер 10 из 10!",
           "published_at": "2026-07-10T07:00:12Z",
-          "views": 1491,
+          "views": 1492,
           "likes": 9,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=mb9A6Y3NoZw"
@@ -2483,7 +2483,7 @@
           "id": "6LN9h3_9MYA",
           "title": "Дизайнер 10 из 10!",
           "published_at": "2026-07-08T07:00:17Z",
-          "views": 1156,
+          "views": 1157,
           "likes": 10,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=6LN9h3_9MYA"
@@ -2532,15 +2532,15 @@
       "subscribers_hidden": false,
       "channel_total_videos": 466,
       "q3_videos": 6,
-      "q3_views_total": 35628,
-      "q3_views_average": 5938,
-      "q3_views_median": 1004,
+      "q3_views_total": 35834,
+      "q3_views_average": 5972.333333333333,
+      "q3_views_median": 1008.5,
       "top_video": {
         "id": "OCDApumwfr0",
         "title": "Ulbi TV: ИИ и будущее разработки",
         "published_at": "2026-07-17T12:51:54Z",
-        "views": 28425,
-        "likes": 799,
+        "views": 28537,
+        "likes": 798,
         "comments": 245,
         "url": "https://www.youtube.com/watch?v=OCDApumwfr0"
       },
@@ -2549,7 +2549,7 @@
           "id": "dkO6sZlKYFU",
           "title": "Евгений Кокуйкин: как ИИ пытается сбежать",
           "published_at": "2026-09-25T10:33:38Z",
-          "views": 987,
+          "views": 988,
           "likes": 10,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=dkO6sZlKYFU"
@@ -2558,7 +2558,7 @@
           "id": "wW1NqOAtD9o",
           "title": "Как прошел GoCloud Tech 2025",
           "published_at": "2026-09-21T11:33:29Z",
-          "views": 362,
+          "views": 369,
           "likes": 1,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=wW1NqOAtD9o"
@@ -2567,7 +2567,7 @@
           "id": "22refl0Xrxs",
           "title": "Onigiri: Как опубликоваться в Steam? AI в Gamedev",
           "published_at": "2026-09-04T20:03:09Z",
-          "views": 4354,
+          "views": 4432,
           "likes": 29,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=22refl0Xrxs"
@@ -2585,7 +2585,7 @@
           "id": "gZKQEbYgnFw",
           "title": "Александр Абрамов: модели, агенты и будущее, которое уже наступило",
           "published_at": "2026-08-09T06:35:54Z",
-          "views": 1021,
+          "views": 1029,
           "likes": 24,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=gZKQEbYgnFw"
@@ -2594,8 +2594,8 @@
           "id": "OCDApumwfr0",
           "title": "Ulbi TV: ИИ и будущее разработки",
           "published_at": "2026-07-17T12:51:54Z",
-          "views": 28425,
-          "likes": 799,
+          "views": 28537,
+          "likes": 798,
           "comments": 245,
           "url": "https://www.youtube.com/watch?v=OCDApumwfr0"
         }
@@ -2614,16 +2614,16 @@
       "match_candidates": null,
       "subscribers": 10300,
       "subscribers_hidden": false,
-      "channel_total_videos": 902,
+      "channel_total_videos": 905,
       "q3_videos": 63,
-      "q3_views_total": 693362,
-      "q3_views_average": 11005.746031746032,
-      "q3_views_median": 1701,
+      "q3_views_total": 693597,
+      "q3_views_average": 11009.47619047619,
+      "q3_views_median": 1702,
       "top_video": {
         "id": "W0-ObyrU1Rk",
         "title": "Открываем регистрацию на Selectel ТехноДень!",
         "published_at": "2026-08-17T13:34:03Z",
-        "views": 75543,
+        "views": 75546,
         "likes": 44,
         "comments": 0,
         "url": "https://www.youtube.com/watch?v=W0-ObyrU1Rk"
@@ -2642,7 +2642,7 @@
           "id": "upblgqVHEjQ",
           "title": "Серверный SSD — лишние расходы или вложение в надежность? 🤔",
           "published_at": "2026-09-28T09:37:58Z",
-          "views": 14969,
+          "views": 14977,
           "likes": 170,
           "comments": 16,
           "url": "https://www.youtube.com/watch?v=upblgqVHEjQ"
@@ -2660,7 +2660,7 @@
           "id": "OX6D_9HliK0",
           "title": "Аукцион выделенных серверов: скидки до 80%",
           "published_at": "2026-09-25T10:20:15Z",
-          "views": 34428,
+          "views": 34430,
           "likes": 1,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=OX6D_9HliK0"
@@ -2669,7 +2669,7 @@
           "id": "eGZ3kHoE6-k",
           "title": "Скидки до 80% на выделенные серверы",
           "published_at": "2026-09-25T10:16:51Z",
-          "views": 27979,
+          "views": 27985,
           "likes": 5,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=eGZ3kHoE6-k"
@@ -2678,7 +2678,7 @@
           "id": "Sxw01fvA114",
           "title": "Кто отвечает за утечку, если ее устроил ИИ-агент?",
           "published_at": "2026-09-24T13:59:48Z",
-          "views": 711,
+          "views": 712,
           "likes": 9,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=Sxw01fvA114"
@@ -2687,7 +2687,7 @@
           "id": "OaCyUUtHYJo",
           "title": "Тихая серверная — повод для беспокойства 👀",
           "published_at": "2026-09-23T11:33:04Z",
-          "views": 1775,
+          "views": 1783,
           "likes": 37,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=OaCyUUtHYJo"
@@ -2696,7 +2696,7 @@
           "id": "eh2ssT_OhKU",
           "title": "Всего 4% ложных данных на входе — и модель ошибается в 10 раз чаще ⚠️",
           "published_at": "2026-09-22T14:11:53Z",
-          "views": 678,
+          "views": 679,
           "likes": 11,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=eh2ssT_OhKU"
@@ -2705,7 +2705,7 @@
           "id": "NX32oWXo7vw",
           "title": "Архитектура данных в эпоху ИИ: как избежать дорогих ошибок | Подкаст Selectel «Сегодня на ретро»",
           "published_at": "2026-09-22T13:51:14Z",
-          "views": 51288,
+          "views": 51312,
           "likes": 26,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=NX32oWXo7vw"
@@ -2714,7 +2714,7 @@
           "id": "BUdSFDwB464",
           "title": "Самый бесполезный бэкап — тот, который зашифровали вместе с продом.",
           "published_at": "2026-09-21T10:52:40Z",
-          "views": 430,
+          "views": 436,
           "likes": 8,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=BUdSFDwB464"
@@ -2723,7 +2723,7 @@
           "id": "NvOvGxEzZf4",
           "title": "Кажется, что DNS, OSI и HTTPS — база? Тогда вот три вопроса на разогрев 🤓",
           "published_at": "2026-09-18T12:59:42Z",
-          "views": 1445,
+          "views": 1449,
           "likes": 27,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=NvOvGxEzZf4"
@@ -2741,7 +2741,7 @@
           "id": "ygCBrz7KNOY",
           "title": "Чем больше инструкций у ИИ-агента, тем лучше он работает? Не всегда.",
           "published_at": "2026-09-15T12:16:53Z",
-          "views": 18145,
+          "views": 18146,
           "likes": 143,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=ygCBrz7KNOY"
@@ -2750,7 +2750,7 @@
           "id": "snan3mhk_B8",
           "title": "Зачем ИИ-компании скупают книги и срезают с них корешки? 📚",
           "published_at": "2026-09-14T13:51:18Z",
-          "views": 37193,
+          "views": 37197,
           "likes": 167,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=snan3mhk_B8"
@@ -2759,7 +2759,7 @@
           "id": "OCWnqGUTomo",
           "title": "Кто не успел — тот доплатил 💸",
           "published_at": "2026-09-11T09:49:42Z",
-          "views": 1015,
+          "views": 1017,
           "likes": 7,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=OCWnqGUTomo"
@@ -2768,7 +2768,7 @@
           "id": "jymRTmCNBy0",
           "title": "Фабрика ИИ-агентов Kolmogorov.ai на инфраструктуре Selectel",
           "published_at": "2026-09-10T22:40:30Z",
-          "views": 721,
+          "views": 723,
           "likes": 7,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=jymRTmCNBy0"
@@ -2777,7 +2777,7 @@
           "id": "79wbyIxlNhg",
           "title": "Уверены, что хорошо знаете базовые термины машинного обучения?",
           "published_at": "2026-09-10T10:37:35Z",
-          "views": 1082,
+          "views": 1085,
           "likes": 14,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=79wbyIxlNhg"
@@ -2786,7 +2786,7 @@
           "id": "gHTiGMb6Kh8",
           "title": "Как вентиляция целого офиса...",
           "published_at": "2026-09-09T09:05:27Z",
-          "views": 44903,
+          "views": 44905,
           "likes": 185,
           "comments": 8,
           "url": "https://www.youtube.com/watch?v=gHTiGMb6Kh8"
@@ -2795,7 +2795,7 @@
           "id": "gLaI6LpXE0I",
           "title": "60 миллиардов токенов в месяц. Это не рекорд, а обычный рабочий расход",
           "published_at": "2026-09-08T15:01:14Z",
-          "views": 20523,
+          "views": 20526,
           "likes": 120,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=gLaI6LpXE0I"
@@ -2813,7 +2813,7 @@
           "id": "-752ZoasCNo",
           "title": "Пока вы читаете этот пост, ваш смартфон может помогать атаке на чужой сервер.",
           "published_at": "2026-09-04T11:12:59Z",
-          "views": 1318,
+          "views": 1319,
           "likes": 13,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=-752ZoasCNo"
@@ -2822,7 +2822,7 @@
           "id": "R21UGxa_7tk",
           "title": "✉️ У вас есть непрочитанное сообщение (1)",
           "published_at": "2026-09-03T14:03:18Z",
-          "views": 8133,
+          "views": 8140,
           "likes": 95,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=R21UGxa_7tk"
@@ -2831,7 +2831,7 @@
           "id": "ICLGtt_jqG0",
           "title": "Открытые LLM или локальные ИИ-модели — как бизнесу внедрить нейросети?",
           "published_at": "2026-09-03T10:07:28Z",
-          "views": 23530,
+          "views": 23551,
           "likes": 146,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=ICLGtt_jqG0"
@@ -2841,7 +2841,7 @@
           "title": "Объем памяти или количество ядер — на что смотреть при выборе ускорителя 👀",
           "published_at": "2026-09-01T13:16:14Z",
           "views": 52863,
-          "likes": 251,
+          "likes": 250,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=Sn60RMm4-T4"
         },
@@ -2858,7 +2858,7 @@
           "id": "UKiCF2RxwEg",
           "title": "🎤 Сходим вместе?",
           "published_at": "2026-08-28T10:35:07Z",
-          "views": 46656,
+          "views": 46657,
           "likes": 324,
           "comments": 8,
           "url": "https://www.youtube.com/watch?v=UKiCF2RxwEg"
@@ -2867,7 +2867,7 @@
           "id": "2Itx2NbwH30",
           "title": "Какую роль все-таки занимает LLM? 🤖",
           "published_at": "2026-08-27T12:13:01Z",
-          "views": 3745,
+          "views": 3753,
           "likes": 25,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=2Itx2NbwH30"
@@ -2876,7 +2876,7 @@
           "id": "uBDd4jnn4z4",
           "title": "Почему сайт опять долго загружается?",
           "published_at": "2026-08-26T11:41:55Z",
-          "views": 29835,
+          "views": 29836,
           "likes": 185,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=uBDd4jnn4z4"
@@ -2885,7 +2885,7 @@
           "id": "Rd8Jp0v-CPc",
           "title": "В этот миф вы могли поверить 👇",
           "published_at": "2026-08-24T14:21:18Z",
-          "views": 2074,
+          "views": 2076,
           "likes": 31,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=Rd8Jp0v-CPc"
@@ -2903,7 +2903,7 @@
           "id": "oKDW7NoMwHY",
           "title": "Мы нашли подходящий сервер для экспериментов 🤩",
           "published_at": "2026-08-21T11:14:35Z",
-          "views": 30439,
+          "views": 30440,
           "likes": 179,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=oKDW7NoMwHY"
@@ -2912,7 +2912,7 @@
           "id": "J1-j6aq4FJY",
           "title": "Кибербезопасность в эпоху ИИ: как меняются DDoS и другие атаки | Подкаст Selectel «Сегодня на ретро»",
           "published_at": "2026-08-20T08:28:05Z",
-          "views": 52180,
+          "views": 52185,
           "likes": 19,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=J1-j6aq4FJY"
@@ -2921,7 +2921,7 @@
           "id": "Jjep-XTY-kA",
           "title": "Тот самый вопрос в три часа ночи: куда дует сервер?",
           "published_at": "2026-08-19T12:45:11Z",
-          "views": 2159,
+          "views": 2161,
           "likes": 51,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=Jjep-XTY-kA"
@@ -2930,7 +2930,7 @@
           "id": "E5VZdkojFvM",
           "title": "В заказе — 9 лишних порций чая 😱",
           "published_at": "2026-08-18T12:37:15Z",
-          "views": 1432,
+          "views": 1433,
           "likes": 20,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=E5VZdkojFvM"
@@ -2939,7 +2939,7 @@
           "id": "W0-ObyrU1Rk",
           "title": "Открываем регистрацию на Selectel ТехноДень!",
           "published_at": "2026-08-17T13:34:03Z",
-          "views": 75543,
+          "views": 75546,
           "likes": 44,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=W0-ObyrU1Rk"
@@ -2948,7 +2948,7 @@
           "id": "caxxc242WmQ",
           "title": "Ваши домены в Selectel за рубль",
           "published_at": "2026-08-14T09:00:09Z",
-          "views": 1490,
+          "views": 1496,
           "likes": 12,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=caxxc242WmQ"
@@ -2957,7 +2957,7 @@
           "id": "I3NukBcROcw",
           "title": "Есть ли ARM в дата-центрах?",
           "published_at": "2026-08-12T14:29:49Z",
-          "views": 4219,
+          "views": 4220,
           "likes": 45,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=I3NukBcROcw"
@@ -2966,7 +2966,7 @@
           "id": "MxkSkXgCmWk",
           "title": "Топ-3 нейросети для генерации видео ⚡️",
           "published_at": "2026-08-10T12:40:44Z",
-          "views": 1315,
+          "views": 1319,
           "likes": 26,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=MxkSkXgCmWk"
@@ -2975,7 +2975,7 @@
           "id": "4PMuhOBkImI",
           "title": "Серверы заказывали? Мы доставили.",
           "published_at": "2026-08-07T14:25:57Z",
-          "views": 2487,
+          "views": 2488,
           "likes": 28,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=4PMuhOBkImI"
@@ -2984,7 +2984,7 @@
           "id": "u-VEiZBt5TU",
           "title": "Мощные видеокарты — далеко не все, что нужно для работы ИИ 🤯",
           "published_at": "2026-08-06T14:34:04Z",
-          "views": 2669,
+          "views": 2670,
           "likes": 54,
           "comments": 4,
           "url": "https://www.youtube.com/watch?v=u-VEiZBt5TU"
@@ -2993,7 +2993,7 @@
           "id": "EThc9QSWW68",
           "title": "Нейросети можно запускать только на дорогом сервере с несколькими новейшими видеокартами. Или нет?",
           "published_at": "2026-08-04T13:41:41Z",
-          "views": 2698,
+          "views": 2700,
           "likes": 50,
           "comments": 5,
           "url": "https://www.youtube.com/watch?v=EThc9QSWW68"
@@ -3002,7 +3002,7 @@
           "id": "wHCMdd5P56g",
           "title": "Ваш смартфон мощнее суперкомпьютера…30-летней давности",
           "published_at": "2026-08-03T14:34:14Z",
-          "views": 1832,
+          "views": 1833,
           "likes": 37,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=wHCMdd5P56g"
@@ -3011,7 +3011,7 @@
           "id": "MGISe_p6fho",
           "title": "🆎 Буквы разные читать в названии ML-моделей",
           "published_at": "2026-07-31T10:59:40Z",
-          "views": 1438,
+          "views": 1439,
           "likes": 36,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=MGISe_p6fho"
@@ -3020,7 +3020,7 @@
           "id": "85wDU5xI6b0",
           "title": "Как настроить аварийное восстановление с возможностью георезерва",
           "published_at": "2026-07-30T22:34:41Z",
-          "views": 188,
+          "views": 190,
           "likes": 6,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=85wDU5xI6b0"
@@ -3029,7 +3029,7 @@
           "id": "P7NLCK5M--E",
           "title": "Вот где хранятся ваши картинки 👇",
           "published_at": "2026-07-30T15:13:18Z",
-          "views": 1421,
+          "views": 1423,
           "likes": 25,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=P7NLCK5M--E"
@@ -3038,8 +3038,8 @@
           "id": "WZZXcbuiXzw",
           "title": "Об этих лайфхаках для работы с серверами все молчат",
           "published_at": "2026-07-29T13:57:22Z",
-          "views": 2558,
-          "likes": 83,
+          "views": 2563,
+          "likes": 84,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=WZZXcbuiXzw"
         },
@@ -3056,7 +3056,7 @@
           "id": "BmOMb811jpg",
           "title": "Устали писать заметки со встреч? ✍️",
           "published_at": "2026-07-24T09:00:26Z",
-          "views": 1081,
+          "views": 1082,
           "likes": 15,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=BmOMb811jpg"
@@ -3065,7 +3065,7 @@
           "id": "ziTKwq6iPzY",
           "title": "Как запускать и масштабировать ИИ в собственном контуре",
           "published_at": "2026-07-23T22:43:30Z",
-          "views": 335,
+          "views": 344,
           "likes": 6,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=ziTKwq6iPzY"
@@ -3074,7 +3074,7 @@
           "id": "n7p5HNkbthM",
           "title": "Нейросеть опять отвечает дольше секунды 👿",
           "published_at": "2026-07-23T12:13:49Z",
-          "views": 1701,
+          "views": 1702,
           "likes": 26,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=n7p5HNkbthM"
@@ -3083,7 +3083,7 @@
           "id": "XIIBkCre6N0",
           "title": "Как обеспечить безопасность IT-инфраструктуры: инструменты и стратегия защиты от DDoS",
           "published_at": "2026-07-21T22:34:42Z",
-          "views": 174,
+          "views": 179,
           "likes": 5,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=XIIBkCre6N0"
@@ -3092,7 +3092,7 @@
           "id": "GoN6YZ9kfmI",
           "title": "Не каждая ИИ-модель подойдет вашему бизнесу ❗",
           "published_at": "2026-07-21T13:08:15Z",
-          "views": 1700,
+          "views": 1702,
           "likes": 45,
           "comments": 2,
           "url": "https://www.youtube.com/watch?v=GoN6YZ9kfmI"
@@ -3101,7 +3101,7 @@
           "id": "D2OOzwbq3uU",
           "title": "Что общего у интернета и клубники? 🍓",
           "published_at": "2026-07-17T08:50:24Z",
-          "views": 674,
+          "views": 675,
           "likes": 13,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=D2OOzwbq3uU"
@@ -3110,7 +3110,7 @@
           "id": "BUwagqiC0nY",
           "title": "OpenSearch Dashboards: обзор возможностей сервиса и пример использования",
           "published_at": "2026-07-17T01:17:55Z",
-          "views": 209,
+          "views": 215,
           "likes": 5,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=BUwagqiC0nY"
@@ -3119,7 +3119,7 @@
           "id": "nEtNB7QsSIQ",
           "title": "Защита от технических ошибок — резервирование 💯",
           "published_at": "2026-07-16T12:34:48Z",
-          "views": 377,
+          "views": 378,
           "likes": 16,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=nEtNB7QsSIQ"
@@ -3128,7 +3128,7 @@
           "id": "nbFVkxk5a_o",
           "title": "Сервер по цене квартиры 😱",
           "published_at": "2026-07-15T12:06:12Z",
-          "views": 34827,
+          "views": 34829,
           "likes": 189,
           "comments": 12,
           "url": "https://www.youtube.com/watch?v=nbFVkxk5a_o"
@@ -3146,7 +3146,7 @@
           "id": "-qWZtJllZ-M",
           "title": "Рабочий метод, чтобы превзойти учителя 👇",
           "published_at": "2026-07-14T12:57:04Z",
-          "views": 407,
+          "views": 408,
           "likes": 13,
           "comments": 3,
           "url": "https://www.youtube.com/watch?v=-qWZtJllZ-M"
@@ -3164,7 +3164,7 @@
           "id": "Qm-nqoBf9d0",
           "title": "Решили показать свои скелеты в шкафу 🗄️",
           "published_at": "2026-07-09T10:55:54Z",
-          "views": 971,
+          "views": 972,
           "likes": 28,
           "comments": 7,
           "url": "https://www.youtube.com/watch?v=Qm-nqoBf9d0"
@@ -3173,7 +3173,7 @@
           "id": "9ot3Yiyw5q4",
           "title": "Кто сильнее — Go или Rust? 🏆",
           "published_at": "2026-07-07T12:07:26Z",
-          "views": 1087,
+          "views": 1135,
           "likes": 23,
           "comments": 11,
           "url": "https://www.youtube.com/watch?v=9ot3Yiyw5q4"
@@ -3182,7 +3182,7 @@
           "id": "g88dPThrl5g",
           "title": "Насколько хорошо вы разбираетесь в железе? 🤔",
           "published_at": "2026-07-03T11:59:23Z",
-          "views": 325,
+          "views": 326,
           "likes": 7,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=g88dPThrl5g"
@@ -3272,18 +3272,18 @@
       "match_score": 1,
       "match_method": "handle",
       "match_candidates": null,
-      "subscribers": 2320,
+      "subscribers": 2330,
       "subscribers_hidden": false,
-      "channel_total_videos": 106,
+      "channel_total_videos": 107,
       "q3_videos": 8,
-      "q3_views_total": 2317,
-      "q3_views_average": 289.625,
+      "q3_views_total": 2328,
+      "q3_views_average": 291,
       "q3_views_median": 227.5,
       "top_video": {
         "id": "nog1i6Z9vec",
         "title": "Большие данные, продуктовый подход и самообучение: разговор с CDO RWB",
         "published_at": "2026-09-08T15:39:21Z",
-        "views": 973,
+        "views": 982,
         "likes": 17,
         "comments": 1,
         "url": "https://www.youtube.com/watch?v=nog1i6Z9vec"
@@ -3302,7 +3302,7 @@
           "id": "nog1i6Z9vec",
           "title": "Большие данные, продуктовый подход и самообучение: разговор с CDO RWB",
           "published_at": "2026-09-08T15:39:21Z",
-          "views": 973,
+          "views": 982,
           "likes": 17,
           "comments": 1,
           "url": "https://www.youtube.com/watch?v=nog1i6Z9vec"
@@ -3320,7 +3320,7 @@
           "id": "7Yw6uWoJGHg",
           "title": "Единая система оценки задач техписателей: как внедрить новый подход без боли | Евгения Красильникова",
           "published_at": "2026-07-21T11:15:51Z",
-          "views": 20,
+          "views": 21,
           "likes": 0,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=7Yw6uWoJGHg"
@@ -3356,7 +3356,7 @@
           "id": "6RJV_ysu2eY",
           "title": "Open Source, AI и Fork'и: первый выпуск подкаста Tech Talks",
           "published_at": "2026-07-01T11:41:05Z",
-          "views": 341,
+          "views": 342,
           "likes": 16,
           "comments": 0,
           "url": "https://www.youtube.com/watch?v=6RJV_ysu2eY"

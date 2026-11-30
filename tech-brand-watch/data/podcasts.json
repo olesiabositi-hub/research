@@ -7,7 +7,7 @@
     "label": "Q3 2026"
   },
   "status": "presence_topics",
-  "updated_at": "2026-11-23T16:54:23.137Z",
+  "updated_at": "2026-11-30T17:51:01.495Z",
   "source_label": "Public podcast RSS (iTunes/Deezer), YouTube & RUTUBE video versions, Telegram announcements",
   "note": "Прослушивания конкурентов публично несопоставимы и не собираются. Показаны выпуски Q3, частота, длительность и темы; просмотры — только видеоверсий выпусков на YouTube/RUTUBE (снимок на дату updated_at); охват анонсов — просмотры постов в Telegram. Темы определяются по словарю ключевых слов в названиях и описаниях — это ориентир, а не ручная разметка.",
   "summary": {
@@ -306,9 +306,9 @@
       },
       "error": null,
       "episodes_source": "rss",
-      "episodes_total": 16,
+      "episodes_total": 17,
       "first_episode_at": "2025-12-10T02:00:00.000Z",
-      "last_episode_at": "2026-11-04T10:05:37.000Z",
+      "last_episode_at": "2026-11-25T04:00:00.000Z",
       "q3_episodes": 5,
       "avg_duration_min": 54.5,
       "median_gap_days": 21.2,
@@ -347,19 +347,19 @@
       "video": {
         "youtube": {
           "q3_videos": 5,
-          "median_views": 1677,
-          "total_views": 8763,
+          "median_views": 1686,
+          "total_views": 8807,
           "top": {
             "title": "От аварии до аварии: Incident, Problem и Risk Management | «В SREду на кухне» | AvitoTech",
             "url": "https://www.youtube.com/watch?v=tfdWJcOp30E",
-            "views": 2782,
+            "views": 2789,
             "published_at": "2026-09-02T12:00:09Z"
           }
         },
         "rutube": {
           "q3_videos": 5,
-          "median_views": 42,
-          "total_views": 223,
+          "median_views": 43,
+          "total_views": 225,
           "top": {
             "title": "Что такое релизы? И причем тут Feature Flags, Canary и Rollback? | «В SREду на кухне» | AvitoTech",
             "url": "https://rutube.ru/video/728720948956b052d94c53ffe0c567b5/",
@@ -371,21 +371,21 @@
       "telegram": {
         "handle": "avitotech",
         "announcements_q3": 4,
-        "median_views": 6560,
+        "median_views": 6570,
         "posts": [
           {
             "url": "https://t.me/avitotech/3469",
-            "views": 4920,
+            "views": 4940,
             "published_at": "2026-09-23T16:02:22.000Z"
           },
           {
             "url": "https://t.me/avitotech/3431",
-            "views": 6320,
+            "views": 6340,
             "published_at": "2026-09-02T16:31:23.000Z"
           },
           {
             "url": "https://t.me/avitotech/3406",
-            "views": 7190,
+            "views": 7200,
             "published_at": "2026-08-12T16:13:01.000Z"
           },
           {
@@ -410,7 +410,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=rT3ua0w_CCw",
-            "views": 2103
+            "views": 2111
           }
         },
         {
@@ -428,7 +428,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=tfdWJcOp30E",
-            "views": 2782
+            "views": 2789
           }
         },
         {
@@ -445,7 +445,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=dqmGI58UUR8",
-            "views": 689
+            "views": 696
           }
         },
         {
@@ -463,7 +463,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=BhZ2ilR38_s",
-            "views": 1512
+            "views": 1525
           }
         },
         {
@@ -480,7 +480,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=R23FjSp8Z-A",
-            "views": 1677
+            "views": 1686
           }
         }
       ],
@@ -540,23 +540,23 @@
       "video": {
         "youtube": {
           "q3_videos": 1,
-          "median_views": 6002,
-          "total_views": 6002,
+          "median_views": 6125,
+          "total_views": 6125,
           "top": {
             "title": "Зачем инженеру продуктовое мышление? | Подкаст «Бэкенд расправил плечи»",
             "url": "https://www.youtube.com/watch?v=8IcZfZjvJQQ",
-            "views": 6002,
+            "views": 6125,
             "published_at": "2026-09-15T07:00:23Z"
           }
         },
         "rutube": {
           "q3_videos": 1,
-          "median_views": 46,
-          "total_views": 46,
+          "median_views": 47,
+          "total_views": 47,
           "top": {
             "title": "Зачем инженеру продуктовое мышление? | Подкаст «Бэкенд расправил плечи»",
             "url": "https://rutube.ru/video/a3fa3e57845f6916098dbad144a29080/",
-            "views": 46,
+            "views": 47,
             "published_at": "2026-09-15T10:01:16.000Z"
           }
         }
@@ -564,11 +564,11 @@
       "telegram": {
         "handle": "avitotech",
         "announcements_q3": 1,
-        "median_views": 6090,
+        "median_views": 6110,
         "posts": [
           {
             "url": "https://t.me/avitotech/3455",
-            "views": 6090,
+            "views": 6110,
             "published_at": "2026-09-15T16:01:17.000Z"
           }
         ]
@@ -590,7 +590,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=8IcZfZjvJQQ",
-            "views": 6002
+            "views": 6125
           }
         }
       ],
@@ -621,12 +621,12 @@
       "video": {
         "youtube": {
           "q3_videos": 2,
-          "median_views": 2041.5,
-          "total_views": 4083,
+          "median_views": 2060,
+          "total_views": 4120,
           "top": {
             "title": "Когда сотрудник уходит: чек-лист для тех, кто остаётся | Подкаст «Свободный слот»",
             "url": "https://www.youtube.com/watch?v=s3MEDuXtEa8",
-            "views": 2088,
+            "views": 2115,
             "published_at": "2026-07-16T09:00:26Z"
           }
         },
@@ -645,16 +645,16 @@
       "telegram": {
         "handle": "avitotech",
         "announcements_q3": 2,
-        "median_views": 7025,
+        "median_views": 7040,
         "posts": [
           {
             "url": "https://t.me/avitotech/3414",
-            "views": 6630,
+            "views": 6650,
             "published_at": "2026-08-21T13:12:19.000Z"
           },
           {
             "url": "https://t.me/avitotech/3388",
-            "views": 7420,
+            "views": 7430,
             "published_at": "2026-07-20T15:05:42.000Z"
           }
         ]
@@ -670,7 +670,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=s3MEDuXtEa8",
-            "views": 2088
+            "views": 2115
           }
         },
         {
@@ -683,7 +683,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=Y51N_H2fZS0",
-            "views": 1995
+            "views": 2005
           }
         }
       ],
@@ -718,11 +718,11 @@
       "telegram": {
         "handle": "avitotech",
         "announcements_q3": 1,
-        "median_views": 6110,
+        "median_views": 6120,
         "posts": [
           {
             "url": "https://t.me/avitotech/3459",
-            "views": 6110,
+            "views": 6120,
             "published_at": "2026-09-18T13:01:15.000Z"
           }
         ]
@@ -769,16 +769,16 @@
       "telegram": {
         "handle": "avitotech",
         "announcements_q3": 2,
-        "median_views": 6360,
+        "median_views": 6370,
         "posts": [
           {
             "url": "https://t.me/avitotech/3415",
-            "views": 6140,
+            "views": 6150,
             "published_at": "2026-08-24T12:01:06.000Z"
           },
           {
             "url": "https://t.me/avitotech/3395",
-            "views": 6580,
+            "views": 6590,
             "published_at": "2026-07-28T14:31:56.000Z"
           }
         ]
@@ -845,11 +845,11 @@
       "telegram": {
         "handle": "ozon_tech",
         "announcements_q3": 1,
-        "median_views": 10400,
+        "median_views": 10500,
         "posts": [
           {
             "url": "https://t.me/ozon_tech/2193",
-            "views": 10400,
+            "views": 10500,
             "published_at": "2026-07-03T11:27:04.000Z"
           }
         ]
@@ -993,12 +993,12 @@
       "video": {
         "youtube": {
           "q3_videos": 2,
-          "median_views": 51734,
-          "total_views": 103468,
+          "median_views": 51748.5,
+          "total_views": 103497,
           "top": {
             "title": "Кибербезопасность в эпоху ИИ: как меняются DDoS и другие атаки | Подкаст Selectel «Сегодня на ретро»",
             "url": "https://www.youtube.com/watch?v=J1-j6aq4FJY",
-            "views": 52180,
+            "views": 52185,
             "published_at": "2026-08-20T08:28:05Z"
           }
         },
@@ -1030,7 +1030,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=NX32oWXo7vw",
-            "views": 51288
+            "views": 51312
           }
         },
         {
@@ -1046,7 +1046,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=J1-j6aq4FJY",
-            "views": 52180
+            "views": 52185
           }
         }
       ],
@@ -1092,12 +1092,12 @@
       "video": {
         "youtube": {
           "q3_videos": 1,
-          "median_views": 341,
-          "total_views": 341,
+          "median_views": 342,
+          "total_views": 342,
           "top": {
             "title": "Open Source, AI и Fork'и: первый выпуск подкаста Tech Talks",
             "url": "https://www.youtube.com/watch?v=6RJV_ysu2eY",
-            "views": 341,
+            "views": 342,
             "published_at": "2026-07-01T11:41:05Z"
           }
         },
@@ -1106,21 +1106,21 @@
       "telegram": {
         "handle": "tech_rwb",
         "announcements_q3": 3,
-        "median_views": 5520,
+        "median_views": 5530,
         "posts": [
           {
             "url": "https://t.me/tech_rwb/1063",
-            "views": 8840,
+            "views": 8870,
             "published_at": "2026-09-09T10:55:21.000Z"
           },
           {
             "url": "https://t.me/tech_rwb/1038",
-            "views": 5520,
+            "views": 5530,
             "published_at": "2026-07-16T08:05:34.000Z"
           },
           {
             "url": "https://t.me/tech_rwb/1021",
-            "views": 5060,
+            "views": 5070,
             "published_at": "2026-07-01T14:16:39.000Z"
           }
         ]
@@ -1141,7 +1141,7 @@
           "video": {
             "platform": "YouTube",
             "url": "https://www.youtube.com/watch?v=6RJV_ysu2eY",
-            "views": 341
+            "views": 342
           }
         }
       ],
@@ -1197,8 +1197,8 @@
           "author": "Joe Saul-Sehy and Josh ‘OG’ Bannerman, CFP",
           "feed_url": "https://rss.art19.com/stacking-benjamins",
           "apple_url": "https://podcasts.apple.com/ru/podcast/the-stacking-benjamins-show/id650045209?uo=4",
-          "episodes_listed": 1558,
-          "last_release": "2026-11-23T07:01:00Z"
+          "episodes_listed": 1561,
+          "last_release": "2026-11-30T08:01:00Z"
         },
         {
           "apple_id": 1832816678,
@@ -1206,7 +1206,7 @@
           "author": "Exotic Car Hacks",
           "feed_url": "https://feed.podbean.com/revonomics/feed.xml",
           "apple_url": "https://podcasts.apple.com/ru/podcast/revonomics-an-exotic-car-hacks-podcast/id1832816678?uo=4",
-          "episodes_listed": 67,
+          "episodes_listed": 68,
           "last_release": "2026-11-18T15:44:00Z"
         },
         {
@@ -1234,7 +1234,7 @@
           "feed_url": "https://rss.amperwave.net/v2/feed/audacy/a051d0ef755e1f73d1aef53c5aa8a17c",
           "apple_url": "https://podcasts.apple.com/ru/podcast/total-information-am/id994593909?uo=4",
           "episodes_listed": 536,
-          "last_release": "2026-11-23T14:52:00Z"
+          "last_release": "2026-11-30T14:37:00Z"
         }
       ]
     },
@@ -1350,7 +1350,7 @@
           "author": "AdTechGod, The AdTech God",
           "feed_url": "https://feeds.megaphone.fm/EAATE5455623661",
           "apple_url": "https://podcasts.apple.com/ru/podcast/adtechgod-pod/id1705070045?uo=4",
-          "episodes_listed": 219,
+          "episodes_listed": 220,
           "last_release": "2026-11-17T13:38:00Z"
         },
         {
@@ -1360,7 +1360,7 @@
           "feed_url": "https://audioboom.com/channels/4976875.rss",
           "apple_url": "https://podcasts.apple.com/ru/podcast/the-madtech-podcast/id1439578854?uo=4",
           "episodes_listed": 500,
-          "last_release": "2026-11-20T10:52:00Z"
+          "last_release": "2026-11-30T07:19:00Z"
         },
         {
           "apple_id": 1804599575,
@@ -1386,7 +1386,7 @@
           "author": "AdTechGod and Jeremy Bloom",
           "feed_url": "https://feeds.megaphone.fm/EAATE3202127214",
           "apple_url": "https://podcasts.apple.com/ru/podcast/the-advertising-forum-by-marketecture/id1739843681?uo=4",
-          "episodes_listed": 95,
+          "episodes_listed": 96,
           "last_release": "2026-11-19T14:18:00Z"
         },
         {
@@ -1465,11 +1465,11 @@
       "telegram": {
         "handle": "konturtech",
         "announcements_q3": 1,
-        "median_views": 1870,
+        "median_views": 1880,
         "posts": [
           {
             "url": "https://t.me/konturtech/2119",
-            "views": 1870,
+            "views": 1880,
             "published_at": "2026-07-03T10:46:27.000Z"
           }
         ]

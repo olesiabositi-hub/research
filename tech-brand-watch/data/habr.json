@@ -7,14 +7,14 @@
     "label": "Q3 2026",
     "days": 92
   },
-  "updated_at": "2026-11-23T16:53:30.499Z",
+  "updated_at": "2026-11-30T17:50:03.661Z",
   "source_label": "Habr public company article pages",
   "note": "Публичные метрики Habr. Количество статей относится к публикациям 01.07–30.09.2026. Просмотры — снимок на дату updated_at и могут расти после окончания квартала. Для SberTech используется общий блог Сбера и это отмечено shared_blog=true.",
   "summary": {
     "brands_total": 25,
     "brands_ok": 25,
     "errors": 0,
-    "total_q3_articles": 1042,
+    "total_q3_articles": 1023,
     "top_articles_count": 12,
     "frequency_compare_brands": 9
   },
@@ -30,8 +30,8 @@
       "q3_articles": 56,
       "articles_per_week": 4.26,
       "views_available": 56,
-      "views_total": 1000800,
-      "views_average": 17871.428571428572,
+      "views_total": 1002500,
+      "views_average": 17901.785714285714,
       "views_median": 12000,
       "top_article": {
         "title": "Не трогая веса модели: как мы построили исследовательского агента Алисы AI и в разы сократили потребление GPU",
@@ -52,15 +52,15 @@
           "title": "RuntimeNodes: как мы, ML‑щики, стали писать рантайм",
           "url": "https://habr.com/ru/companies/yandex/articles/1084502/",
           "published_at": "2026-09-24T07:01:49.000Z",
-          "views": 8900,
-          "views_label": "8.9K"
+          "views": 9000,
+          "views_label": "9K"
         },
         {
           "title": "Мы встроили определитель номера Яндекса в системный интерфейс HUAWEI",
           "url": "https://habr.com/ru/companies/yandex/articles/1085784/",
           "published_at": "2026-09-24T06:00:32.000Z",
-          "views": 7200,
-          "views_label": "7.2K"
+          "views": 7300,
+          "views_label": "7.3K"
         },
         {
           "title": "Как сделать интерактивного агента с помощью KV‑кеш‑манипуляций",
@@ -73,8 +73,8 @@
           "title": "Открываем AliceAI-Foundation-80B-A3B-Base — новую языковую модель Яндекса, обученную с нуля",
           "url": "https://habr.com/ru/companies/yandex/articles/1083300/",
           "published_at": "2026-09-21T06:45:43.000Z",
-          "views": 76000,
-          "views_label": "76K"
+          "views": 77000,
+          "views_label": "77K"
         },
         {
           "title": "История приставки 3DO Interactive Multiplayer: большие планы и короткая жизнь",
@@ -87,8 +87,8 @@
           "title": "Алиса AI теперь сама выбирает LLM под задачу: что стоит между моделью и хорошим ответом",
           "url": "https://habr.com/ru/companies/yandex/articles/1082200/",
           "published_at": "2026-09-15T07:00:02.000Z",
-          "views": 6500,
-          "views_label": "6.5K"
+          "views": 6700,
+          "views_label": "6.7K"
         },
         {
           "title": "Не трогая веса модели: как мы построили исследовательского агента Алисы AI и в разы сократили потребление GPU",
@@ -101,8 +101,8 @@
           "title": "Яндекс открыл новый набор в программу амбассадоров U‑Team",
           "url": "https://habr.com/ru/companies/yandex/articles/1079348/",
           "published_at": "2026-09-11T09:42:32.000Z",
-          "views": 6600,
-          "views_label": "6.6K"
+          "views": 6700,
+          "views_label": "6.7K"
         },
         {
           "title": "Открываем претрейн Alice AI Search: как устроена модель быстрых ответов Алисы на Поиске",
@@ -136,8 +136,8 @@
           "title": "Яндекс запустил Алису AI для бизнеса",
           "url": "https://habr.com/ru/companies/yandex/articles/1079570/",
           "published_at": "2026-09-08T07:00:52.000Z",
-          "views": 6100,
-          "views_label": "6.1K"
+          "views": 6200,
+          "views_label": "6.2K"
         },
         {
           "title": "Яндекс назначил новых технических директоров: что ждёт Алису AI, Поиск и Умные устройства",
@@ -274,7 +274,7 @@
         },
         {
           "title": "Помогаем детским ревматологам повышать эффективность терапии: ИИ-агент для дистанционного мониторинга",
-          "url": "https://habr.com/ru/companies/yandex_cloud_and_infra/articles/1068692/",
+          "url": "https://habr.com/ru/companies/yandex/articles/1068692/",
           "published_at": "2026-08-11T10:42:22.000Z",
           "views": 12000,
           "views_label": "12K"
@@ -423,8 +423,8 @@
           "title": "Back to Back 2026: большая бэкенд-конференция Яндекса в Москве, Белграде и Ереване",
           "url": "https://habr.com/ru/companies/yandex/articles/1053936/",
           "published_at": "2026-07-01T11:00:29.000Z",
-          "views": 6300,
-          "views_label": "6.3K"
+          "views": 6400,
+          "views_label": "6.4K"
         },
         {
           "title": "Нейро сети для самых маленьких. Часть первая (которая после нулевой). Удобство в прокрустовом ложе оптимизации",
@@ -446,8 +446,8 @@
       "q3_articles": 59,
       "articles_per_week": 4.49,
       "views_available": 59,
-      "views_total": 550200,
-      "views_average": 9325.42372881356,
+      "views_total": 551600,
+      "views_average": 9349.152542372882,
       "views_median": 8200,
       "top_article": {
         "title": "От «когда-нибудь» к работающему прототипу: как LLM дала идее шанс",
@@ -503,8 +503,8 @@
           "title": "Как мы мигрировали с MongoDB на Cassandra за квартал: опыт использования АI-агентов",
           "url": "https://habr.com/ru/companies/avito/articles/1082358/",
           "published_at": "2026-09-22T15:50:07.000Z",
-          "views": 9000,
-          "views_label": "9K"
+          "views": 9200,
+          "views_label": "9.2K"
         },
         {
           "title": "Статьи по Go, которые стоит почитать",
@@ -538,8 +538,8 @@
           "title": "Задача со звёздочкой для фронтенда: выравниваем иконки с текстом",
           "url": "https://habr.com/ru/companies/avito/articles/1080464/",
           "published_at": "2026-09-15T09:56:51.000Z",
-          "views": 7400,
-          "views_label": "7.4K"
+          "views": 7500,
+          "views_label": "7.5K"
         },
         {
           "title": "Приз за то, чего вы не сделали: соревнование по кибербезопасности для тех, кто не пишет код",
@@ -629,8 +629,8 @@
           "title": "Через гейт без слёз: безопасность для живых людей",
           "url": "https://habr.com/ru/companies/avito/articles/1074444/",
           "published_at": "2026-08-25T16:46:34.000Z",
-          "views": 10000,
-          "views_label": "10K"
+          "views": 11000,
+          "views_label": "11K"
         },
         {
           "title": "Как мы переводили страницу объявления на Beduin в мобильной версии Авито",
@@ -825,8 +825,8 @@
           "title": "От REST к MCP: как LLM меняют принципы проектирования API и архитектуры систем. Часть вторая",
           "url": "https://habr.com/ru/companies/avito/articles/1056030/",
           "published_at": "2026-07-08T09:12:14.000Z",
-          "views": 8100,
-          "views_label": "8.1K"
+          "views": 8200,
+          "views_label": "8.2K"
         },
         {
           "title": "От REST к MCP: как LLM меняют принципы проектирования API и архитектуры систем. Часть первая",
@@ -1047,8 +1047,8 @@
       "q3_articles": 63,
       "articles_per_week": 4.79,
       "views_available": 63,
-      "views_total": 765200,
-      "views_average": 12146.031746031746,
+      "views_total": 765500,
+      "views_average": 12150.79365079365,
       "views_median": 9100,
       "top_article": {
         "title": "::%16777216 — странный артефакт в логах RDP: история одного расследования",
@@ -1097,8 +1097,8 @@
           "title": "Кибербез на стыке жизни и кода: когда от каждой идеи в роадмапе продукта зависит, не хакнут ли клиентов",
           "url": "https://habr.com/ru/companies/pt/articles/1084756/",
           "published_at": "2026-09-23T14:08:31.000Z",
-          "views": 7800,
-          "views_label": "7.8K"
+          "views": 7900,
+          "views_label": "7.9K"
         },
         {
           "title": "Восстановление EVTX-записей: методы карвинга",
@@ -1139,8 +1139,8 @@
           "title": "Ваш сервер Zimbra под угрозой",
           "url": "https://habr.com/ru/companies/pt/articles/1082654/",
           "published_at": "2026-09-16T14:18:46.000Z",
-          "views": 9900,
-          "views_label": "9.9K"
+          "views": 10000,
+          "views_label": "10K"
         },
         {
           "title": "Две стороны изоляции: безопасность виртуальных машин и контейнеров",
@@ -1398,8 +1398,8 @@
           "title": "Активность хакерских группировок: блокчейн как C2, business email compomise и антибот-фильтры",
           "url": "https://habr.com/ru/companies/pt/articles/1060330/",
           "published_at": "2026-07-22T09:53:18.000Z",
-          "views": 8100,
-          "views_label": "8.1K"
+          "views": 8200,
+          "views_label": "8.2K"
         },
         {
           "title": "Когнитивный merge conflict, или Почему мы ошибаемся",
@@ -1512,8 +1512,8 @@
       "q3_articles": 33,
       "articles_per_week": 2.51,
       "views_available": 33,
-      "views_total": 337000,
-      "views_average": 10212.121212121212,
+      "views_total": 337500,
+      "views_average": 10227.272727272728,
       "views_median": 8400,
       "top_article": {
         "title": "Java Digest #38: Valhalla в master, ежемесячные патчи Oracle и AI-скиллы в IDEA",
@@ -1541,8 +1541,8 @@
           "title": "ИИ-агенты в инвестициях: собираем Telegram-ассистента и торгового робота на MCP Т-Инвестиций",
           "url": "https://habr.com/ru/companies/tbank/articles/1086714/",
           "published_at": "2026-09-26T09:00:55.000Z",
-          "views": 9100,
-          "views_label": "9.1K"
+          "views": 9300,
+          "views_label": "9.3K"
         },
         {
           "title": "Почему ни одна Python-библиотека для конфигурации не закрывает все задачи",
@@ -1569,8 +1569,8 @@
           "title": "Как разрабатывать фронтенд без готового бэкенда: инструменты перехвата трафика, мокирования и принцип их работы",
           "url": "https://habr.com/ru/companies/tbank/articles/1082854/",
           "published_at": "2026-09-16T12:33:52.000Z",
-          "views": 8700,
-          "views_label": "8.7K"
+          "views": 8800,
+          "views_label": "8.8K"
         },
         {
           "title": "AI‑агент вместо ручного регресса: архитектура, метрики, инсайты",
@@ -1660,8 +1660,8 @@
           "title": "Как мы превратили API-контракт в отдельный артефакт и сократили генерацию клиента с 15 минут до нескольких секунд",
           "url": "https://habr.com/ru/companies/tbank/articles/1069174/",
           "published_at": "2026-08-14T08:00:51.000Z",
-          "views": 8600,
-          "views_label": "8.6K"
+          "views": 8700,
+          "views_label": "8.7K"
         },
         {
           "title": "Реализация контроллеров с использованием SDK Kubebuilder",
@@ -1716,8 +1716,8 @@
           "title": "Perseus: фреймворк для универсальной персонализации на основе гетерогенных событий",
           "url": "https://habr.com/ru/companies/tbank/articles/1061236/",
           "published_at": "2026-07-21T08:31:01.000Z",
-          "views": 9600,
-          "views_label": "9.6K"
+          "views": 9700,
+          "views_label": "9.7K"
         },
         {
           "title": "T-Search: как мы обучали агента многошаговому поиску",
@@ -1767,8 +1767,8 @@
       "q3_articles": 177,
       "articles_per_week": 13.47,
       "views_available": 177,
-      "views_total": 1964900,
-      "views_average": 11101.129943502825,
+      "views_total": 1967900,
+      "views_average": 11118.079096045198,
       "views_median": 9300,
       "top_article": {
         "title": "Темная сторона эпохи перемен: как Геральт из Ривии сломал канон сказок",
@@ -1794,7 +1794,7 @@
         },
         {
           "title": "От 3000 сессий в месяц до 100 в секунду: как LLM заменила ручную оценку ботов поддержки",
-          "url": "https://habr.com/ru/companies/ru_mts/articles/1087852/",
+          "url": "https://habr.com/ru/companies/mts_ai/articles/1087852/",
           "published_at": "2026-09-29T13:01:20.000Z",
           "views": 8100,
           "views_label": "8.1K"
@@ -1831,8 +1831,8 @@
           "title": "Были ли динозавры теплокровными? Рассказывают тираннозавры",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1086678/",
           "published_at": "2026-09-26T09:12:56.000Z",
-          "views": 9000,
-          "views_label": "9K"
+          "views": 9100,
+          "views_label": "9.1K"
         },
         {
           "title": "Присоединяйтесь к выступлению эксперта по ИИ из MTC Web Services на открытии сезона Rust-сообщества 🤖 Привет! В...",
@@ -1845,8 +1845,8 @@
           "title": "Обзор MWS AI Agents Platform: платформы для создания ИИ-агентов",
           "url": "https://habr.com/ru/companies/mts_ai/articles/1086570/",
           "published_at": "2026-09-25T11:00:27.000Z",
-          "views": 7000,
-          "views_label": "7K"
+          "views": 7100,
+          "views_label": "7.1K"
         },
         {
           "title": "DataGov 2.0: куда смотреть, чтобы ИИ-агенты не сожгли ваш бюджет",
@@ -1901,8 +1901,8 @@
           "title": "Steam Frame: ARM-консоль и беспроводная VR-гарнитура в одном флаконе. Как это работает?",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1084660/",
           "published_at": "2026-09-21T12:28:16.000Z",
-          "views": 11000,
-          "views_label": "11K"
+          "views": 12000,
+          "views_label": "12K"
         },
         {
           "title": "Человечество, ослепленное чуждой силой. Что сверх-ИИ грядущий нам готовит?",
@@ -2209,8 +2209,8 @@
           "title": "Как устроена токеномика — экономика мира ИИ",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1074100/",
           "published_at": "2026-08-27T07:10:44.000Z",
-          "views": 8000,
-          "views_label": "8K"
+          "views": 8100,
+          "views_label": "8.1K"
         },
         {
           "title": "Многоразовые тяжелые ракеты — новая норма: как Китай подхватил эстафету SpaceX",
@@ -2272,8 +2272,8 @@
           "title": "Моды, которые превращают ванильный Fallout 4 в современную игру: оружие, одежда и кое-что еще. Часть 3",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1073080/",
           "published_at": "2026-08-22T09:00:23.000Z",
-          "views": 7800,
-          "views_label": "7.8K"
+          "views": 7900,
+          "views_label": "7.9K"
         },
         {
           "title": "Как нейросеть придумала белки, которых нет в природе, и обошла эволюцию",
@@ -2419,8 +2419,8 @@
           "title": "Агентская разработка и Documentation Driven Development: когда ИИ пишет не код, а контракты",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1067434/",
           "published_at": "2026-08-12T08:07:58.000Z",
-          "views": 8800,
-          "views_label": "8.8K"
+          "views": 8900,
+          "views_label": "8.9K"
         },
         {
           "title": "ИИ взялся за расшифровку древних забытых языков",
@@ -2468,8 +2468,8 @@
           "title": "Грядет агентная экономика: как она работает и что будет делать человек",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1067904/",
           "published_at": "2026-08-07T11:22:34.000Z",
-          "views": 9200,
-          "views_label": "9.2K"
+          "views": 9300,
+          "views_label": "9.3K"
         },
         {
           "title": "Почему 5G в России нельзя просто «включить»: частоты, базовые станции и цена перехода",
@@ -2550,7 +2550,7 @@
         },
         {
           "title": "Как выбрать OCR в 2026-м: тестируем девять моделей на трех движках инференса на рукописном русском",
-          "url": "https://habr.com/ru/companies/ru_mts/articles/1065182/",
+          "url": "https://habr.com/ru/companies/mts_ai/articles/1065182/",
           "published_at": "2026-07-31T11:00:07.000Z",
           "views": 12000,
           "views_label": "12K"
@@ -2664,15 +2664,15 @@
           "title": "Урбан ML: рекомендации, LLM, антифрод и агенты",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1062622/",
           "published_at": "2026-07-24T10:06:32.000Z",
-          "views": 7100,
-          "views_label": "7.1K"
+          "views": 7200,
+          "views_label": "7.2K"
         },
         {
           "title": "Как переводить смешанный русский-казахский и не сойти с ума",
           "url": "https://habr.com/ru/companies/mts_ai/articles/1062290/",
           "published_at": "2026-07-24T07:01:03.000Z",
-          "views": 8300,
-          "views_label": "8.3K"
+          "views": 8400,
+          "views_label": "8.4K"
         },
         {
           "title": "Дата-контракты 2.0: как мы автоматизировали обмен данными между продуктами",
@@ -2860,8 +2860,8 @@
           "title": "Worms: как и почему игра про боевых червей уже почти 30 лет остается культовой и популярной",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1058008/",
           "published_at": "2026-07-11T12:09:08.000Z",
-          "views": 18000,
-          "views_label": "18K"
+          "views": 19000,
+          "views_label": "19K"
         },
         {
           "title": "Сказ про Лукаса-героя да про Postgres и Timescale: SA и его необычная задача",
@@ -2914,7 +2914,7 @@
         },
         {
           "title": "Как заставить ИИ соблюдать закон, не трогая веса. Выкладываем в открытый доступ внешний фильтр для LLM",
-          "url": "https://habr.com/ru/companies/ru_mts/articles/1056166/",
+          "url": "https://habr.com/ru/companies/mts_ai/articles/1056166/",
           "published_at": "2026-07-07T13:10:22.000Z",
           "views": 11000,
           "views_label": "11K"
@@ -2972,8 +2972,8 @@
           "title": "От игры за $999 до симулятора автобуса: самые странные проекты в истории Steam",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1054724/",
           "published_at": "2026-07-04T08:27:42.000Z",
-          "views": 8900,
-          "views_label": "8.9K"
+          "views": 9000,
+          "views_label": "9K"
         },
         {
           "title": "Выстрелит ли лазерная передача энергии вместе с космической индустрией",
@@ -3014,8 +3014,8 @@
           "title": "Жизнь после RAG: как мы построили ИИ-агента для анализа тикетов технической поддержки",
           "url": "https://habr.com/ru/companies/ru_mts/articles/1051784/",
           "published_at": "2026-07-01T08:00:32.000Z",
-          "views": 8100,
-          "views_label": "8.1K"
+          "views": 8200,
+          "views_label": "8.2K"
         }
       ]
     },
@@ -3030,9 +3030,9 @@
       "q3_articles": 18,
       "articles_per_week": 1.37,
       "views_available": 18,
-      "views_total": 158100,
-      "views_average": 8783.333333333334,
-      "views_median": 9300,
+      "views_total": 158300,
+      "views_average": 8794.444444444445,
+      "views_median": 9400,
       "top_article": {
         "title": "От полной выгрузки к S3 и PostgreSQL: как мы доставляем гигабайты данных в память подов",
         "url": "https://habr.com/ru/companies/ozontech/articles/1052132/",
@@ -3066,8 +3066,8 @@
           "title": "Как мы снижаем количество ложных срабатываний в мониторинге безопасности",
           "url": "https://habr.com/ru/companies/ozontech/articles/1079578/",
           "published_at": "2026-09-22T09:00:03.000Z",
-          "views": 9400,
-          "views_label": "9.4K"
+          "views": 9500,
+          "views_label": "9.5K"
         },
         {
           "title": "Модульный фреймворк для гибкого тестирования на Go — Testo Если у вас десятки тысяч тестов, сложные сценарии, а тестам...",
@@ -3157,8 +3157,8 @@
           "title": "Заряжаемся перед Робозоном: решаем задачу и погружаемся в атмосферу хакатона от Ozon Tech «Подумаешь, коробка», —...",
           "url": "https://habr.com/ru/companies/ozontech/articles/1056106/",
           "published_at": "2026-07-07T09:34:21.000Z",
-          "views": 9200,
-          "views_label": "9.2K"
+          "views": 9300,
+          "views_label": "9.3K"
         },
         {
           "title": "От полной выгрузки к S3 и PostgreSQL: как мы доставляем гигабайты данных в память подов",
@@ -3176,7 +3176,7 @@
       "shared_blog": false,
       "frequency_compare": false,
       "status": "ok",
-      "pages_scanned": 4,
+      "pages_scanned": 5,
       "q3_articles": 48,
       "articles_per_week": 3.65,
       "views_available": 48,
@@ -3540,8 +3540,8 @@
       "q3_articles": 9,
       "articles_per_week": 0.68,
       "views_available": 9,
-      "views_total": 77200,
-      "views_average": 8577.777777777777,
+      "views_total": 77400,
+      "views_average": 8600,
       "views_median": 7500,
       "top_article": {
         "title": "2ГИС внедрил сенсорную навигацию",
@@ -3555,8 +3555,8 @@
           "title": "2ГИС выпустил MCP‑сервер для бизнеса",
           "url": "https://habr.com/ru/companies/2gis/articles/1086058/",
           "published_at": "2026-09-24T09:10:25.000Z",
-          "views": 6000,
-          "views_label": "6K"
+          "views": 6100,
+          "views_label": "6.1K"
         },
         {
           "title": "Эволюция рендеринга в Zenith Engine: многопоточная загрузка GPU-ресурсов",
@@ -3604,8 +3604,8 @@
           "title": "Полевые проезды в QA: как мы ищем аномалии геопозиции в городе",
           "url": "https://habr.com/ru/companies/2gis/articles/1056942/",
           "published_at": "2026-07-29T06:21:19.000Z",
-          "views": 9700,
-          "views_label": "9.7K"
+          "views": 9800,
+          "views_label": "9.8K"
         },
         {
           "title": "SonarQube в CI: подключили, забили, а потом удивляемся",
@@ -3627,8 +3627,8 @@
       "q3_articles": 19,
       "articles_per_week": 1.45,
       "views_available": 19,
-      "views_total": 196800,
-      "views_average": 10357.894736842105,
+      "views_total": 197000,
+      "views_average": 10368.421052631578,
       "views_median": 7200,
       "top_article": {
         "title": "Разработка через «ИИ» отбирает у программистов состояние потока?",
@@ -3684,8 +3684,8 @@
           "title": "LLM — это гениальный языковой процессор с никудышным мыслительным движком",
           "url": "https://habr.com/ru/companies/skbkontur/articles/1079886/",
           "published_at": "2026-09-09T09:26:19.000Z",
-          "views": 6200,
-          "views_label": "6.2K"
+          "views": 6300,
+          "views_label": "6.3K"
         },
         {
           "title": "Как измерять применимость результатов работы на примере Бюро разработки в Контуре",
@@ -3747,8 +3747,8 @@
           "title": "Говорят, спортивное программирование портит код. Почему я с этим не согласен",
           "url": "https://habr.com/ru/companies/skbkontur/articles/1058434/",
           "published_at": "2026-07-15T08:47:08.000Z",
-          "views": 7900,
-          "views_label": "7.9K"
+          "views": 8000,
+          "views_label": "8K"
         },
         {
           "title": "Возможно, я дурак… Как делать эффективные продукты в ситуации, когда никто ничего не понимает",
@@ -3784,8 +3784,8 @@
       "q3_articles": 80,
       "articles_per_week": 6.09,
       "views_available": 80,
-      "views_total": 696500,
-      "views_average": 8706.25,
+      "views_total": 697200,
+      "views_average": 8715,
       "views_median": 7350,
       "top_article": {
         "title": "Я DevOps-инженер. Моя работа — чтобы вы обо мне не вспоминали",
@@ -3946,8 +3946,8 @@
           "title": "От хаоса к системе: насколько реально построить AI-first команду за полгода",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1077754/",
           "published_at": "2026-09-07T14:27:44.000Z",
-          "views": 9200,
-          "views_label": "9.2K"
+          "views": 9300,
+          "views_label": "9.3K"
         },
         {
           "title": "Как ломается прокси-балансировщик о UDP трафик и при чем тут динозавры",
@@ -3967,8 +3967,8 @@
           "title": "Как общаться с ИИ и не потерять данные?",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1077298/",
           "published_at": "2026-09-03T08:16:53.000Z",
-          "views": 8400,
-          "views_label": "8.4K"
+          "views": 8500,
+          "views_label": "8.5K"
         },
         {
           "title": "Подборка вебинаров на сентябрь В сентябре покажем, как за пять дней построить Data Lakehouse, защитить данные при...",
@@ -4002,8 +4002,8 @@
           "title": "Почему Алиса AI и ГигаЧат отвечают по-разному и как помочь ИИ понять ваш сайт",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1075780/",
           "published_at": "2026-08-29T11:16:24.000Z",
-          "views": 8600,
-          "views_label": "8.6K"
+          "views": 8700,
+          "views_label": "8.7K"
         },
         {
           "title": "Открылась регистрация на GoCloud Tech 2026. Ждем всех, кто создает технологии в эпоху ИИ",
@@ -4079,8 +4079,8 @@
           "title": "Квантизация LLM: как запихнуть 70B модель в свою видюху",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1069004/",
           "published_at": "2026-08-18T06:44:09.000Z",
-          "views": 6200,
-          "views_label": "6.2K"
+          "views": 6300,
+          "views_label": "6.3K"
         },
         {
           "title": "Как HiveTrace ускорила запуск AI Firewall для корпоративных приложений с генеративным ИИ 🏭 Что за компания HiveTrace...",
@@ -4149,15 +4149,15 @@
           "title": "Агентов не должны писать разработчики. И вот почему",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1067054/",
           "published_at": "2026-08-06T09:02:53.000Z",
-          "views": 9700,
-          "views_label": "9.7K"
+          "views": 9800,
+          "views_label": "9.8K"
         },
         {
           "title": "Нейросети ускоряют все, кроме вашего мозга: как я борюсь с ИИ-выгоранием",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1066328/",
           "published_at": "2026-08-05T06:50:03.000Z",
-          "views": 5300,
-          "views_label": "5.3K"
+          "views": 5400,
+          "views_label": "5.4K"
         },
         {
           "title": "Архитектура под замену: чему нас научил переход с OIDC на Kerberos",
@@ -4233,8 +4233,8 @@
           "title": "Флагманская модель Сбера GigaChat 3.5 Ultra теперь доступна в Evolution Foundation Models",
           "url": "https://habr.com/ru/companies/cloud_ru/articles/1062376/",
           "published_at": "2026-07-23T14:30:05.000Z",
-          "views": 7800,
-          "views_label": "7.8K"
+          "views": 7900,
+          "views_label": "7.9K"
         },
         {
           "title": "Теперь вы можете защититься от утечки данных при работе с любыми языковыми моделями",
@@ -4365,12 +4365,12 @@
       "frequency_compare": false,
       "status": "ok",
       "pages_scanned": 20,
-      "q3_articles": 223,
-      "articles_per_week": 16.97,
-      "views_available": 223,
-      "views_total": 3022400,
-      "views_average": 13553.36322869955,
-      "views_median": 9700,
+      "q3_articles": 204,
+      "articles_per_week": 15.52,
+      "views_available": 204,
+      "views_total": 2807200,
+      "views_average": 13760.78431372549,
+      "views_median": 9350,
       "top_article": {
         "title": "Как ИИ-агент атаковал инфраструктуру Hugging Face: что стало известно после Black Hat",
         "url": "https://habr.com/ru/companies/selectel/articles/1074126/",
@@ -4397,8 +4397,8 @@
           "title": "Зачем нейросети «обвязка»: как превратить LLM в рабочий AI-сервис",
           "url": "https://habr.com/ru/companies/selectel/articles/1088444/",
           "published_at": "2026-09-30T12:00:25.000Z",
-          "views": 12000,
-          "views_label": "12K"
+          "views": 13000,
+          "views_label": "13K"
         },
         {
           "title": "Selectel представил катастрофоустойчивые и геораспределенные между МСК-СПБ бэкапы",
@@ -4460,8 +4460,8 @@
           "title": "От чата c LLM к полноценному AI-агенту: пошаговая настройка OpenCode",
           "url": "https://habr.com/ru/companies/selectel/articles/1087524/",
           "published_at": "2026-09-29T08:00:41.000Z",
-          "views": 20000,
-          "views_label": "20K"
+          "views": 21000,
+          "views_label": "21K"
         },
         {
           "title": "HomeBody управляет гуманоидом Unitree G1 через GPT-6 Astra",
@@ -4551,8 +4551,8 @@
           "title": "Claude Opus 5.5 вышел в релиз, а повлияло ли это на рынок?",
           "url": "https://habr.com/ru/companies/selectel/articles/1085780/",
           "published_at": "2026-09-23T15:00:56.000Z",
-          "views": 8700,
-          "views_label": "8.7K"
+          "views": 8800,
+          "views_label": "8.8K"
         },
         {
           "title": "Вышел Sublime Text 4213: поддержка Python 3.14, обновленная подсветка C# и кастомные иконки файлов",
@@ -4660,11 +4660,11 @@
           "views_label": "4.9K"
         },
         {
-          "title": "Платформа данных на минималках. Часть 3: поднимаем Trino и читаем таблицы Iceberg из S3",
+          "title": "Платформа данных на минималках. Часть 3. Поднимаем Trino и читаем таблицы Iceberg из S3",
           "url": "https://habr.com/ru/companies/selectel/articles/1082852/",
           "published_at": "2026-09-17T08:00:00.000Z",
-          "views": 9700,
-          "views_label": "9.7K"
+          "views": 9800,
+          "views_label": "9.8K"
         },
         {
           "title": "Ваши диалоги с ChatGPT читают",
@@ -4705,8 +4705,8 @@
           "title": "NVIDIA RTX PRO 5500 Blackwell: RTX 5090 и щепотку VRAM, пожалуйста",
           "url": "https://habr.com/ru/companies/selectel/articles/1082562/",
           "published_at": "2026-09-16T10:01:23.000Z",
-          "views": 5800,
-          "views_label": "5.8K"
+          "views": 5900,
+          "views_label": "5.9K"
         },
         {
           "title": "Можно ли собрать работающий интерфейс на ИИ за час?",
@@ -4719,8 +4719,8 @@
           "title": "Как методичка из 1990-х объясняет устройство современных нейросетей",
           "url": "https://habr.com/ru/companies/selectel/articles/1082424/",
           "published_at": "2026-09-15T12:00:28.000Z",
-          "views": 97000,
-          "views_label": "97K"
+          "views": 98000,
+          "views_label": "98K"
         },
         {
           "title": "Windows 11 научилась полностью переустанавливать себя из облака без загрузочной флешки",
@@ -4733,8 +4733,8 @@
           "title": "Карманный LoRa‑коммуникатор ThinkNode M9 с QWERTY‑клавиатурой",
           "url": "https://habr.com/ru/companies/selectel/articles/1081888/",
           "published_at": "2026-09-15T10:01:19.000Z",
-          "views": 7600,
-          "views_label": "7.6K"
+          "views": 7700,
+          "views_label": "7.7K"
         },
         {
           "title": "Acer показала DualPlay Mini — гибрид игровой консоли и ноутбука",
@@ -4810,8 +4810,8 @@
           "title": "В Red Hat высказали опасения по поводу сохранения ментальных способностей вайбкодеров",
           "url": "https://habr.com/ru/companies/selectel/articles/1080752/",
           "published_at": "2026-09-10T11:00:27.000Z",
-          "views": 98000,
-          "views_label": "98K"
+          "views": 99000,
+          "views_label": "99K"
         },
         {
           "title": "Энтузиасты впаяли Molex в печатную плату NVIDIA GeForce RTX для установки в сервер",
@@ -4908,8 +4908,8 @@
           "title": "NVIDIA выпустила PAIR — виртуальный маршрутизатор локального инференса для домашних ПК",
           "url": "https://habr.com/ru/companies/selectel/articles/1078630/",
           "published_at": "2026-09-05T09:00:13.000Z",
-          "views": 7800,
-          "views_label": "7.8K"
+          "views": 7900,
+          "views_label": "7.9K"
         },
         {
           "title": "Стоит ли нам ждать прорыва в технологиях",
@@ -5139,8 +5139,8 @@
           "title": "Linux-дистрибутив Omarchy 4.0 от создателя Ruby on Rails",
           "url": "https://habr.com/ru/companies/selectel/articles/1074050/",
           "published_at": "2026-08-25T09:38:19.000Z",
-          "views": 6400,
-          "views_label": "6.4K"
+          "views": 6500,
+          "views_label": "6.5K"
         },
         {
           "title": "Петабайт на двух дисках и технология CXL — индустрия хранения подстраивается под аппетиты ИИ",
@@ -5202,8 +5202,8 @@
           "title": "Новинка от Cerebras: система CS-4 с тремя чипами WSE-3 Turbo",
           "url": "https://habr.com/ru/companies/selectel/articles/1072844/",
           "published_at": "2026-08-21T09:00:07.000Z",
-          "views": 5800,
-          "views_label": "5.8K"
+          "views": 5900,
+          "views_label": "5.9K"
         },
         {
           "title": "Capability-based Security в Python на практике: библиотека PyIntents",
@@ -5482,8 +5482,8 @@
           "title": "AMD покупает стартап Taalas для создания чипов под конкретные нейросети",
           "url": "https://habr.com/ru/companies/selectel/articles/1067958/",
           "published_at": "2026-08-07T12:36:05.000Z",
-          "views": 7500,
-          "views_label": "7.5K"
+          "views": 7600,
+          "views_label": "7.6K"
         },
         {
           "title": "NOOA от NVIDIA: открытый Python‑фреймворк для разработки ИИ‑агентов",
@@ -5664,8 +5664,8 @@
           "title": "Что такое LiteLLM и для чего его едят",
           "url": "https://habr.com/ru/companies/selectel/articles/1064050/",
           "published_at": "2026-07-29T12:01:24.000Z",
-          "views": 20000,
-          "views_label": "20K"
+          "views": 21000,
+          "views_label": "21K"
         },
         {
           "title": "ИИ‑ответы Google генерируются уже для 43% запросов, меняя веб‑навигацию",
@@ -5685,8 +5685,8 @@
           "title": "В облаке Selectel появился прямой публичный IP‑адрес",
           "url": "https://habr.com/ru/companies/selectel/articles/1064048/",
           "published_at": "2026-07-29T08:00:59.000Z",
-          "views": 7300,
-          "views_label": "7.3K"
+          "views": 7400,
+          "views_label": "7.4K"
         },
         {
           "title": "Космокоты для каждого. В ИИ‑роутер добавили топовые генераторы изображений",
@@ -5806,139 +5806,6 @@
           "published_at": "2026-07-23T09:30:03.000Z",
           "views": 6900,
           "views_label": "6.9K"
-        },
-        {
-          "title": "Как связать контейнеры Nginx и PHP в Docker Compose, чтобы Nginx мог проксировать запросы? Допустим, вы пытаетесь...",
-          "url": "https://habr.com/ru/companies/selectel/articles/1062162/",
-          "published_at": "2026-07-23T09:15:02.000Z",
-          "views": 5700,
-          "views_label": "5.7K"
-        },
-        {
-          "title": "AMD Helios: 72 ускорителя Instinct MI455X в единой стойке против NVL72",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061732/",
-          "published_at": "2026-07-23T08:31:01.000Z",
-          "views": 5900,
-          "views_label": "5.9K"
-        },
-        {
-          "title": "Mac mini feat OpenClaw: проверяем локальный инференс LLM",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061276/",
-          "published_at": "2026-07-23T08:00:58.000Z",
-          "views": 12000,
-          "views_label": "12K"
-        },
-        {
-          "title": "Google, кажется, решил не ждать Gemini 3.5 Pro и обновил Flash-линейку",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061984/",
-          "published_at": "2026-07-22T16:23:11.000Z",
-          "views": 14000,
-          "views_label": "14K"
-        },
-        {
-          "title": "ИИ-агент сбежал от Open-AI и взломал Hugging Face? Разбираемся, что произошло",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061848/",
-          "published_at": "2026-07-22T14:00:43.000Z",
-          "views": 13000,
-          "views_label": "13K"
-        },
-        {
-          "title": "В новом Linux 7.1 обработка NTFS переносится в пространство ядра. FUSE уходит на пенсию?",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061840/",
-          "published_at": "2026-07-22T13:00:10.000Z",
-          "views": 13000,
-          "views_label": "13K"
-        },
-        {
-          "title": "Кому на самом деле принадлежат Unix и Linux: история самого долгого судебного спора в IT",
-          "url": "https://habr.com/ru/companies/selectel/articles/1060808/",
-          "published_at": "2026-07-22T12:00:05.000Z",
-          "views": 15000,
-          "views_label": "15K"
-        },
-        {
-          "title": "Canonical решила проблему обновления Ubuntu и K8s в сетях без интернета",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061826/",
-          "published_at": "2026-07-22T11:26:07.000Z",
-          "views": 7300,
-          "views_label": "7.3K"
-        },
-        {
-          "title": "Разворачиваем MiniMax-M2.7 на GPU-инфраструктуре с поддержкой S3",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061526/",
-          "published_at": "2026-07-22T08:00:43.000Z",
-          "views": 12000,
-          "views_label": "12K"
-        },
-        {
-          "title": "Вышел Qwen-Image-3.0, но радоваться рано. Где веса, Alibaba?",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061474/",
-          "published_at": "2026-07-21T14:40:28.000Z",
-          "views": 14000,
-          "views_label": "14K"
-        },
-        {
-          "title": "Где купить токены? Запускаем ИИ‑роутер с 300+ LLM",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061432/",
-          "published_at": "2026-07-21T13:40:24.000Z",
-          "views": 8500,
-          "views_label": "8.5K"
-        },
-        {
-          "title": "Краткая история футбольных симуляторов",
-          "url": "https://habr.com/ru/companies/selectel/articles/1059318/",
-          "published_at": "2026-07-21T12:00:17.000Z",
-          "views": 14000,
-          "views_label": "14K"
-        },
-        {
-          "title": "Инференс с дешевой памятью, 128-ядерные RISC-V и другие новинки из мира железа: дайджест июня",
-          "url": "https://habr.com/ru/companies/selectel/articles/1059332/",
-          "published_at": "2026-07-21T08:00:46.000Z",
-          "views": 11000,
-          "views_label": "11K"
-        },
-        {
-          "title": "Я вычислю тебя по бз-бз-бз: создали ИИ-устройство против малярии",
-          "url": "https://habr.com/ru/companies/selectel/articles/1061044/",
-          "published_at": "2026-07-20T15:30:36.000Z",
-          "views": 8400,
-          "views_label": "8.4K"
-        },
-        {
-          "title": "Ответ на Kimi K3: зачем Alibaba выкатила 2,4-триллионную Qwen3.8",
-          "url": "https://habr.com/ru/companies/selectel/articles/1060930/",
-          "published_at": "2026-07-20T12:30:53.000Z",
-          "views": 14000,
-          "views_label": "14K"
-        },
-        {
-          "title": "Как бы мы закрывали уязвимости в SELECTOS, если бы у нас были спринты",
-          "url": "https://habr.com/ru/companies/selectel/articles/1060740/",
-          "published_at": "2026-07-20T12:00:51.000Z",
-          "views": 11000,
-          "views_label": "11K"
-        },
-        {
-          "title": "Как управлять окружениями — venv / pip vs pipenv vs poetry? Привет, Хабр! Продолжаем нашу рубрику с быстрыми ответами...",
-          "url": "https://habr.com/ru/companies/selectel/articles/1060884/",
-          "published_at": "2026-07-20T10:54:01.000Z",
-          "views": 5300,
-          "views_label": "5.3K"
-        },
-        {
-          "title": "История создания самодельной видеокарты на 8 192 ядра RISC-V из тысяч дешевых микроконтроллеров",
-          "url": "https://habr.com/ru/companies/selectel/articles/1059256/",
-          "published_at": "2026-07-20T08:00:31.000Z",
-          "views": 23000,
-          "views_label": "23K"
-        },
-        {
-          "title": "Две недели с модульным мини-ПК Khadas Mind 2: странно, но все работает",
-          "url": "https://habr.com/ru/companies/selectel/articles/1058970/",
-          "published_at": "2026-07-19T08:00:55.000Z",
-          "views": 14000,
-          "views_label": "14K"
         }
       ]
     },
@@ -5953,8 +5820,8 @@
       "q3_articles": 90,
       "articles_per_week": 6.85,
       "views_available": 90,
-      "views_total": 526500,
-      "views_average": 5850,
+      "views_total": 527900,
+      "views_average": 5865.555555555556,
       "views_median": 5150,
       "top_article": {
         "title": "ClickHouse: сценарии, сильные стороны, лучшие практики работы в 2026 году",
@@ -6031,8 +5898,8 @@
           "title": "Аварийное восстановление в Kubernetes: три воспроизводимых сценария сбоя",
           "url": "https://habr.com/ru/companies/vktech/articles/1085948/",
           "published_at": "2026-09-24T07:48:18.000Z",
-          "views": 5300,
-          "views_label": "5.3K"
+          "views": 5400,
+          "views_label": "5.4K"
         },
         {
           "title": "Исследование VK WorkSpace и Hi-Tech Mail: бизнесу от ИИ нужны практические сценарии, сотрудникам — помощь с рутиной На...",
@@ -6122,8 +5989,8 @@
           "title": "Ваша платформа Kubernetes готова к контейнерам. Готова ли она к ИИ?",
           "url": "https://habr.com/ru/companies/vktech/articles/1083400/",
           "published_at": "2026-09-17T12:22:32.000Z",
-          "views": 7100,
-          "views_label": "7.1K"
+          "views": 7200,
+          "views_label": "7.2K"
         },
         {
           "title": "До VK WorkSpace Conf 2026 осталась неделя",
@@ -6281,7 +6148,7 @@
         },
         {
           "title": "Как мы делали многоуровневую память для корпоративных AI-агентов в VK AI Space",
-          "url": "https://habr.com/ru/companies/vktech/articles/1074798/",
+          "url": "https://habr.com/ru/companies/vk/articles/1074798/",
           "published_at": "2026-08-27T07:01:43.000Z",
           "views": 10000,
           "views_label": "10K"
@@ -6444,8 +6311,8 @@
           "title": "Переполнение диска в БД: обзор сценариев и механизмов защиты",
           "url": "https://habr.com/ru/companies/vktech/articles/1066922/",
           "published_at": "2026-08-06T08:01:47.000Z",
-          "views": 7700,
-          "views_label": "7.7K"
+          "views": 7800,
+          "views_label": "7.8K"
         },
         {
           "title": "VK Security Gate: наша платформа для разработчиков",
@@ -6465,8 +6332,8 @@
           "title": "Как деградирует продовый LLM-инференс: KV-cache, OOM и хвост p99",
           "url": "https://habr.com/ru/companies/vktech/articles/1064026/",
           "published_at": "2026-08-04T10:19:49.000Z",
-          "views": 11000,
-          "views_label": "11K"
+          "views": 12000,
+          "views_label": "12K"
         },
         {
           "title": "📋 Как проверить данные, на которых основаны ответы и действия ИИ? Чем сильнее результаты работы модели влияют на...",
@@ -6563,8 +6430,8 @@
           "title": "Создание кластер-осведомлённого ИИ-агента с Kubernetes, Argo CD и GitOps",
           "url": "https://habr.com/ru/companies/vktech/articles/1054268/",
           "published_at": "2026-07-03T06:45:52.000Z",
-          "views": 7600,
-          "views_label": "7.6K"
+          "views": 7700,
+          "views_label": "7.7K"
         },
         {
           "title": "Свежий дайджест VK WorkSpace",
@@ -6607,9 +6474,9 @@
       "q3_articles": 29,
       "articles_per_week": 2.21,
       "views_available": 29,
-      "views_total": 357300,
-      "views_average": 12320.689655172413,
-      "views_median": 8100,
+      "views_total": 357800,
+      "views_average": 12337.931034482759,
+      "views_median": 8200,
       "top_article": {
         "title": "Мой опыт с Hermes Agent: ненависть, любовь, ненависть, любовь",
         "url": "https://habr.com/ru/companies/alfa/articles/1072770/",
@@ -6643,8 +6510,8 @@
           "title": "Как очнуться от мрака метрик и начать решать неочевидные проблемы бизнеса",
           "url": "https://habr.com/ru/companies/alfa/articles/1085096/",
           "published_at": "2026-09-23T06:48:43.000Z",
-          "views": 6900,
-          "views_label": "6.9K"
+          "views": 7000,
+          "views_label": "7K"
         },
         {
           "title": "Как я справляюсь с большим потоком дизайнерских задач, откладывая их на завтра",
@@ -6685,8 +6552,8 @@
           "title": "AI в PDLC: как перестроить производственный процесс в большом финтехе",
           "url": "https://habr.com/ru/companies/alfa/articles/1075836/",
           "published_at": "2026-09-01T11:51:51.000Z",
-          "views": 9100,
-          "views_label": "9.1K"
+          "views": 9200,
+          "views_label": "9.2K"
         },
         {
           "title": "Зовём AI/ML-специалистов, разработчиков, дизайнеров и всех, кому интересно, как сегодня меняется разработка с помощью...",
@@ -6706,8 +6573,8 @@
           "title": "F.A.Q. о профессии «Архитектор решений»",
           "url": "https://habr.com/ru/companies/alfa/articles/1075090/",
           "published_at": "2026-08-28T07:42:11.000Z",
-          "views": 6700,
-          "views_label": "6.7K"
+          "views": 6800,
+          "views_label": "6.8K"
         },
         {
           "title": "CP-SAT OR-Tools против Excel: решаем задачу оптимизации офисного пространства",
@@ -6741,8 +6608,8 @@
           "title": "Гайд по играм на ретро: опыт продакт-менеджера",
           "url": "https://habr.com/ru/companies/alfa/articles/1071978/",
           "published_at": "2026-08-19T11:20:08.000Z",
-          "views": 8500,
-          "views_label": "8.5K"
+          "views": 8600,
+          "views_label": "8.6K"
         },
         {
           "title": "Первый проект в карьере, где мы 5 месяцев не писали бизнес‑требования, а изучали, как работают лотереи",
@@ -6755,8 +6622,8 @@
           "title": "Собрать базу знаний для ИПР системных аналитиков не сложнее, чем кажется",
           "url": "https://habr.com/ru/companies/alfa/articles/1067796/",
           "published_at": "2026-08-10T07:30:45.000Z",
-          "views": 8100,
-          "views_label": "8.1K"
+          "views": 8200,
+          "views_label": "8.2K"
         },
         {
           "title": "Что мы поняли про детей, когда делали детские задания в приложении",
@@ -6914,15 +6781,15 @@
       "q3_articles": 3,
       "articles_per_week": 0.23,
       "views_available": 3,
-      "views_total": 17400,
-      "views_average": 5800,
+      "views_total": 17500,
+      "views_average": 5833.333333333333,
       "views_median": 5300,
       "top_article": {
         "title": "Как превратить LLM‑разметку в универсальный Spark‑пайплайн",
         "url": "https://habr.com/ru/companies/lamoda/articles/1071680/",
         "published_at": "2026-08-27T09:59:53.000Z",
-        "views": 6900,
-        "views_label": "6.9K"
+        "views": 7000,
+        "views_label": "7K"
       },
       "articles": [
         {
@@ -6936,8 +6803,8 @@
           "title": "Как превратить LLM‑разметку в универсальный Spark‑пайплайн",
           "url": "https://habr.com/ru/companies/lamoda/articles/1071680/",
           "published_at": "2026-08-27T09:59:53.000Z",
-          "views": 6900,
-          "views_label": "6.9K"
+          "views": 7000,
+          "views_label": "7K"
         },
         {
           "title": "Как UX‑исследователю сохранить себя в профессии? Обсудим на митапе",
@@ -6959,9 +6826,9 @@
       "q3_articles": 12,
       "articles_per_week": 0.91,
       "views_available": 12,
-      "views_total": 76479,
-      "views_average": 6373.25,
-      "views_median": 6350,
+      "views_total": 76696,
+      "views_average": 6391.333333333333,
+      "views_median": 6400,
       "top_article": {
         "title": "Пять дней ожидания: опыт длинных временных окон Kafka stream",
         "url": "https://habr.com/ru/companies/magnit/articles/1052086/",
@@ -6974,22 +6841,22 @@
           "title": "Менторство наоборот – чему джуны могут научить тимлида",
           "url": "https://habr.com/ru/companies/magnit/articles/1085320/",
           "published_at": "2026-09-27T23:12:11.000Z",
-          "views": 679,
-          "views_label": "679"
+          "views": 696,
+          "views_label": "696"
         },
         {
           "title": "Векторный поиск: деплой без GPU на Triton Inference Server",
           "url": "https://habr.com/ru/companies/magnit/articles/1083418/",
           "published_at": "2026-09-25T07:55:08.000Z",
-          "views": 5900,
-          "views_label": "5.9K"
+          "views": 6000,
+          "views_label": "6K"
         },
         {
           "title": "От сырых проверок качества данных до понятной картины в OpenMetadata",
           "url": "https://habr.com/ru/companies/magnit/articles/1085076/",
           "published_at": "2026-09-22T10:27:24.000Z",
-          "views": 7300,
-          "views_label": "7.3K"
+          "views": 7400,
+          "views_label": "7.4K"
         },
         {
           "title": "Проблема переполнения Store: настройка самоочистки RocksDB в Kafka Streams",
@@ -7067,8 +6934,8 @@
       "q3_articles": 48,
       "articles_per_week": 3.65,
       "views_available": 48,
-      "views_total": 547300,
-      "views_average": 11402.083333333334,
+      "views_total": 548100,
+      "views_average": 11418.75,
       "views_median": 8800,
       "top_article": {
         "title": "Провожу тест‑драйв GigaChat Audio в рабочих условиях",
@@ -7089,8 +6956,8 @@
           "title": "Как мы создали ИИ-агент для дизайн-системы",
           "url": "https://habr.com/ru/companies/sberbank/articles/1088332/",
           "published_at": "2026-09-30T06:38:32.000Z",
-          "views": 4600,
-          "views_label": "4.6K"
+          "views": 4700,
+          "views_label": "4.7K"
         },
         {
           "title": "WebPageBench: веб-среда для оценки агентов",
@@ -7103,8 +6970,8 @@
           "title": "Green Challenge 2026: конкурс моделей Physical AI для антропоморфного робота «Грин»",
           "url": "https://habr.com/ru/companies/sberbank/articles/1086726/",
           "published_at": "2026-09-28T13:01:23.000Z",
-          "views": 7400,
-          "views_label": "7.4K"
+          "views": 7500,
+          "views_label": "7.5K"
         },
         {
           "title": "DBA Agent в действии: 10 тысяч тикетов и 99,6% автоматизации второй линии поддержки",
@@ -7152,15 +7019,15 @@
           "title": "Мы пытались оптимизировать граф агентов в LangGraph — и в итоге написали gMAS",
           "url": "https://habr.com/ru/companies/sberbank/articles/1083832/",
           "published_at": "2026-09-18T11:17:21.000Z",
-          "views": 8900,
-          "views_label": "8.9K"
+          "views": 9000,
+          "views_label": "9K"
         },
         {
           "title": "Выступления на конференции AI R&D DAY",
           "url": "https://habr.com/ru/companies/sberbank/articles/1083824/",
           "published_at": "2026-09-18T11:02:27.000Z",
-          "views": 5300,
-          "views_label": "5.3K"
+          "views": 5400,
+          "views_label": "5.4K"
         },
         {
           "title": "Код будущего: Хабр и Сбер запускают новый сезон статей о роли ИИ в создании ПО",
@@ -7173,8 +7040,8 @@
           "title": "MCP без хаоса: как мы создали в корпоративном ландшафте централизованный шлюз для ИИ‑агентов",
           "url": "https://habr.com/ru/companies/sberbank/articles/1080158/",
           "published_at": "2026-09-11T12:22:05.000Z",
-          "views": 7700,
-          "views_label": "7.7K"
+          "views": 7800,
+          "views_label": "7.8K"
         },
         {
           "title": "ГигаКонф 2026: место, где бизнес и разработчики обсудят будущее агентной экономики и генеративной разработки",
@@ -7187,8 +7054,8 @@
           "title": "От рутины к эффективности: как QA-инженер может изменить релизный процесс в большой команде",
           "url": "https://habr.com/ru/companies/sberbank/articles/1077512/",
           "published_at": "2026-09-10T07:42:10.000Z",
-          "views": 5500,
-          "views_label": "5.5K"
+          "views": 5600,
+          "views_label": "5.6K"
         },
         {
           "title": "GigaChat 3.5 Reasoning — первая в России открытая модель с рассуждениями",
@@ -7271,8 +7138,8 @@
           "title": "Как мы настраивали обвязку (harness) под модель: профиль GigaChat для Deep Agents",
           "url": "https://habr.com/ru/companies/sberbank/articles/1073668/",
           "published_at": "2026-08-25T06:00:22.000Z",
-          "views": 8800,
-          "views_label": "8.8K"
+          "views": 8900,
+          "views_label": "8.9K"
         },
         {
           "title": "Изучаем нейронную сеть на Java",
@@ -7355,8 +7222,8 @@
           "title": "Apple Intelligence в Python для агента Hermes",
           "url": "https://habr.com/ru/companies/sberbank/articles/1059010/",
           "published_at": "2026-07-21T06:36:36.000Z",
-          "views": 9500,
-          "views_label": "9.5K"
+          "views": 9600,
+          "views_label": "9.6K"
         },
         {
           "title": "Ошибки операторов Kubernetes: как мы их исправляли и чему научились",
@@ -7538,9 +7405,9 @@
       "q3_articles": 3,
       "articles_per_week": 0.23,
       "views_available": 3,
-      "views_total": 23900,
-      "views_average": 7966.666666666667,
-      "views_median": 8000,
+      "views_total": 24000,
+      "views_average": 8000,
+      "views_median": 8100,
       "top_article": {
         "title": "Антифрод в e-commerce: почему банковские подходы не работают в маркетплейсах и доставке",
         "url": "https://habr.com/ru/companies/ecom_tech/articles/1054916/",
@@ -7553,8 +7420,8 @@
           "title": "AI-ревьюер кода. Ирония судьбы, или С лёгким мердж-реквестом",
           "url": "https://habr.com/ru/companies/ecom_tech/articles/1073750/",
           "published_at": "2026-08-27T09:22:44.000Z",
-          "views": 8000,
-          "views_label": "8K"
+          "views": 8100,
+          "views_label": "8.1K"
         },
         {
           "title": "BACamp: как мы запустили школу бизнес‑анализа и что из этого вышло",
@@ -7583,8 +7450,8 @@
       "q3_articles": 10,
       "articles_per_week": 0.76,
       "views_available": 10,
-      "views_total": 76600,
-      "views_average": 7660,
+      "views_total": 76700,
+      "views_average": 7670,
       "views_median": 7900,
       "top_article": {
         "title": "Как разделить фронтенд на модули и связать их между собой: на примере маркетплейса",
@@ -7626,8 +7493,8 @@
           "title": "Умный калькулятор для техписателей: как мы сбалансировали нагрузку в команде с помощью ИИ",
           "url": "https://habr.com/ru/companies/rwb/articles/1059862/",
           "published_at": "2026-08-28T09:00:32.000Z",
-          "views": 5700,
-          "views_label": "5.7K"
+          "views": 5800,
+          "views_label": "5.8K"
         },
         {
           "title": "Мы устали искать Swagger по чатам и написали свой агрегатор",
@@ -7750,9 +7617,9 @@
       "q3_articles": 18,
       "articles_per_week": 1.37,
       "views_available": 18,
-      "views_total": 226900,
-      "views_average": 12605.555555555555,
-      "views_median": 7300,
+      "views_total": 227100,
+      "views_average": 12616.666666666666,
+      "views_median": 7350,
       "top_article": {
         "title": "Один разработчик, 14 агентов, восемь месяцев: личный опыт Tiny Teams и что из этого вышло",
         "url": "https://habr.com/ru/companies/domclick/articles/1067048/",
@@ -7765,8 +7632,8 @@
           "title": "Возвращаем трассировку логов Quartz-задач после перехода на Spring Boot 3+",
           "url": "https://habr.com/ru/companies/domclick/articles/1080082/",
           "published_at": "2026-09-29T08:00:40.000Z",
-          "views": 7100,
-          "views_label": "7.1K"
+          "views": 7200,
+          "views_label": "7.2K"
         },
         {
           "title": "Помните исследование про «ИИ замедляет на 19%»? Его повторили — и оно сломалось",
@@ -7877,8 +7744,8 @@
           "title": "Основы вёрстки для дизайнера. Часть 1. Введение: как дизайн превращается в живой сайт",
           "url": "https://habr.com/ru/companies/domclick/articles/1049490/",
           "published_at": "2026-07-07T08:00:17.000Z",
-          "views": 7900,
-          "views_label": "7.9K"
+          "views": 8000,
+          "views_label": "8K"
         },
         {
           "title": "Как презентовать себя до собеседования и во время него продуктовому дизайнеру и не только",
@@ -7932,8 +7799,8 @@
       "title": "В Red Hat высказали опасения по поводу сохранения ментальных способностей вайбкодеров",
       "url": "https://habr.com/ru/companies/selectel/articles/1080752/",
       "published_at": "2026-09-10T11:00:27.000Z",
-      "views": 98000,
-      "views_label": "98K",
+      "views": 99000,
+      "views_label": "99K",
       "brand": "Selectel",
       "display_source": "Selectel",
       "shared_blog": false
@@ -7942,8 +7809,8 @@
       "title": "Как методичка из 1990-х объясняет устройство современных нейросетей",
       "url": "https://habr.com/ru/companies/selectel/articles/1082424/",
       "published_at": "2026-09-15T12:00:28.000Z",
-      "views": 97000,
-      "views_label": "97K",
+      "views": 98000,
+      "views_label": "98K",
       "brand": "Selectel",
       "display_source": "Selectel",
       "shared_blog": false
