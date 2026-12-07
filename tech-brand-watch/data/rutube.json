@@ -6,7 +6,7 @@
     "to": "2026-09-30T23:59:59Z",
     "label": "Q3 2026"
   },
-  "updated_at": "2026-11-30T17:50:55.647Z",
+  "updated_at": "2026-12-07T17:57:11.451Z",
   "source_label": "RUTUBE public JSON endpoints",
   "note": "Бесплатный публичный сбор без авторизации. Количество видео фиксируется за Q3 2026; просмотры этих Q3-видео — текущий публичный снимок RUTUBE и могут расти после окончания квартала. Для Magnit Tech используется отдельный tech-плейлист внутри общего корпоративного канала.",
   "summary": {
@@ -26,8 +26,8 @@
       "status": "ok",
       "q3_videos": 70,
       "views_available": 70,
-      "q3_views_total": 7559,
-      "q3_views_average": 107.98571428571428,
+      "q3_views_total": 7579,
+      "q3_views_average": 108.27142857142857,
       "q3_views_median": 108,
       "top_video": {
         "id": "ef013f589c8f5df88f34749ba6b4c09f",
@@ -214,7 +214,7 @@
           "id": "db880eac055c9a6f96b1a6058d03d915",
           "title": "От аварии до аварии: Incident, Problem и Risk Management | «В SREду на кухне» | AvitoTech",
           "published_at": "2026-09-02T15:00:23.000Z",
-          "views": 41,
+          "views": 42,
           "url": "https://rutube.ru/video/db880eac055c9a6f96b1a6058d03d915/",
           "duration": 3431,
           "origin_type": "rtb"
@@ -502,7 +502,7 @@
           "id": "ec454d8adadb90f701fc4d3e7adad589",
           "title": "Spec-Driven Development: теория, инструменты, практика — Александр Шаповалов",
           "published_at": "2026-07-21T12:00:32.000Z",
-          "views": 223,
+          "views": 229,
           "url": "https://rutube.ru/video/ec454d8adadb90f701fc4d3e7adad589/",
           "duration": 2611,
           "origin_type": "rtb"
@@ -628,7 +628,7 @@
           "id": "d7892ff6013bb136f07d98136a1912b4",
           "title": "System Design на собеседовании: ошибки, которые тебя топят",
           "published_at": "2026-07-03T15:04:06.000Z",
-          "views": 161,
+          "views": 174,
           "url": "https://rutube.ru/video/d7892ff6013bb136f07d98136a1912b4/",
           "duration": 1918,
           "origin_type": "rtb"
@@ -681,8 +681,8 @@
       "status": "ok",
       "q3_videos": 104,
       "views_available": 104,
-      "q3_views_total": 11566,
-      "q3_views_average": 111.21153846153847,
+      "q3_views_total": 11586,
+      "q3_views_average": 111.40384615384616,
       "q3_views_median": 97.5,
       "top_video": {
         "id": "2e092453d78610b717704df22b37b89c",
@@ -815,7 +815,7 @@
           "id": "6e6962d9e6b801849d6e27875f2be965",
           "title": "Корутины в продакшене: как перевести движущийся поезд на асфальт — Алексей Макареня, Kaspersky Lab",
           "published_at": "2026-09-21T10:42:22.000Z",
-          "views": 104,
+          "views": 105,
           "url": "https://rutube.ru/video/6e6962d9e6b801849d6e27875f2be965/",
           "duration": 2613,
           "origin_type": "rtb"
@@ -842,7 +842,7 @@
           "id": "41c4181cb82ddf36d4caf09d29641bd1",
           "title": "Лекция Алексея Ганицева: как мобильная связь изменила нашу жизнь — от GSM до 6G",
           "published_at": "2026-09-18T16:05:49.000Z",
-          "views": 70,
+          "views": 71,
           "url": "https://rutube.ru/video/41c4181cb82ddf36d4caf09d29641bd1/",
           "duration": 3669,
           "origin_type": "rtb"
@@ -941,7 +941,7 @@
           "id": "6d0d920a31e3b3f3307650930acb4239",
           "title": "Запуск нейросетей на ПЛИС. Краевой ИИ. Академическая деятельность.",
           "published_at": "2026-09-11T17:04:26.000Z",
-          "views": 252,
+          "views": 255,
           "url": "https://rutube.ru/video/6d0d920a31e3b3f3307650930acb4239/",
           "duration": 7640,
           "origin_type": "rtb"
@@ -959,7 +959,7 @@
           "id": "ba258b7f5f8c0bb54d6be2c0afa7dd8f",
           "title": "YADRO ✕ C++ Russia встреча С++ сообщества 2026 | Москва | 10.09.2026 |",
           "published_at": "2026-09-10T18:39:42.000Z",
-          "views": 185,
+          "views": 188,
           "url": "https://rutube.ru/video/ba258b7f5f8c0bb54d6be2c0afa7dd8f/",
           "duration": 10084,
           "origin_type": "rtb"
@@ -995,7 +995,7 @@
           "id": "47c081a994c58fe435bf9f078fb36df6",
           "title": "Почему робототехника? Выбор профессии и суровая реальность вуза",
           "published_at": "2026-09-06T10:55:08.000Z",
-          "views": 154,
+          "views": 155,
           "url": "https://rutube.ru/video/47c081a994c58fe435bf9f078fb36df6/",
           "duration": 39,
           "origin_type": "rshorts"
@@ -1049,7 +1049,7 @@
           "id": "22dad97fe60a24e97bba80f751992925",
           "title": "Разгоняем: кто из инженеров нужен, чтобы разработать чип?",
           "published_at": "2026-08-31T15:46:05.000Z",
-          "views": 190,
+          "views": 193,
           "url": "https://rutube.ru/video/22dad97fe60a24e97bba80f751992925/",
           "duration": 3339,
           "origin_type": "rtb"
@@ -1094,7 +1094,7 @@
           "id": "9fb9bbbeaf7b598ca4a50522a4741f80",
           "title": "Функциональные симуляторы: использование, точность, скорость. Симулятор QEMU. TCG engine",
           "published_at": "2026-08-28T17:30:11.000Z",
-          "views": 249,
+          "views": 250,
           "url": "https://rutube.ru/video/9fb9bbbeaf7b598ca4a50522a4741f80/",
           "duration": 7048,
           "origin_type": "rtb"
@@ -1292,7 +1292,7 @@
           "id": "fa5ca4a8934a91132f86486573e8ef88",
           "title": "AOSP / Разработка прошивок / Russian Linux Kernel Community",
           "published_at": "2026-07-31T16:49:49.000Z",
-          "views": 306,
+          "views": 308,
           "url": "https://rutube.ru/video/fa5ca4a8934a91132f86486573e8ef88/",
           "duration": 8748,
           "origin_type": "rtb"
@@ -1391,7 +1391,7 @@
           "id": "a2dfbc6b8f497687b26e8b68d14b61e7",
           "title": "Как попасть в профессию, которой почти не учат в вузах, — история инженера-верификатора",
           "published_at": "2026-07-24T10:28:54.000Z",
-          "views": 154,
+          "views": 156,
           "url": "https://rutube.ru/video/a2dfbc6b8f497687b26e8b68d14b61e7/",
           "duration": 4453,
           "origin_type": "rtb"
@@ -1436,7 +1436,7 @@
           "id": "9b5e927aacbe7abd0eadb6b5b4a4d9c9",
           "title": "Чёрные дыры, ЦЕРН и мифы об ускорителях",
           "published_at": "2026-07-20T17:13:06.000Z",
-          "views": 165,
+          "views": 166,
           "url": "https://rutube.ru/video/9b5e927aacbe7abd0eadb6b5b4a4d9c9/",
           "duration": 58,
           "origin_type": "rshorts"
@@ -1472,7 +1472,7 @@
           "id": "b4719580c8d23cf2302f203c0815df0a",
           "title": "СКИФ в Новосибирске: что это и зачем нужен новый синхротрон. Лекция Дарьи Дороховой.",
           "published_at": "2026-07-17T17:40:29.000Z",
-          "views": 284,
+          "views": 286,
           "url": "https://rutube.ru/video/b4719580c8d23cf2302f203c0815df0a/",
           "duration": 2527,
           "origin_type": "rtb"
@@ -1642,8 +1642,8 @@
       "status": "ok",
       "q3_videos": 53,
       "views_available": 53,
-      "q3_views_total": 8012,
-      "q3_views_average": 151.16981132075472,
+      "q3_views_total": 8015,
+      "q3_views_average": 151.22641509433961,
       "q3_views_median": 151,
       "top_video": {
         "id": "a3666382388204717e81c73227b386ef",
@@ -1758,7 +1758,7 @@
           "id": "5deb8ffd80a9e8dc8bbf4284ed32f4ac",
           "title": "Зачем ИИ-компании скупают книги и срезают с них корешки? 📚",
           "published_at": "2026-09-15T10:38:35.000Z",
-          "views": 223,
+          "views": 224,
           "url": "https://rutube.ru/video/5deb8ffd80a9e8dc8bbf4284ed32f4ac/",
           "duration": 55,
           "origin_type": "rshorts"
@@ -1776,7 +1776,7 @@
           "id": "6d603757dc33f25fd7242cd8be9c6f28",
           "title": "Уверены, что хорошо знаете базовые термины машинного обучения?",
           "published_at": "2026-09-10T13:40:26.000Z",
-          "views": 10,
+          "views": 11,
           "url": "https://rutube.ru/video/6d603757dc33f25fd7242cd8be9c6f28/",
           "duration": 76,
           "origin_type": "rshorts"
@@ -1983,7 +1983,7 @@
           "id": "06cee0ce8379dfdaf0c81ddf92c824c4",
           "title": "Нейросети можно запускать только на дорогом сервере с несколькими новейшими видеокартами. Или нет?",
           "published_at": "2026-08-04T16:44:11.000Z",
-          "views": 97,
+          "views": 98,
           "url": "https://rutube.ru/video/06cee0ce8379dfdaf0c81ddf92c824c4/",
           "duration": 63,
           "origin_type": "rshorts"
@@ -2144,14 +2144,14 @@
       "status": "ok",
       "q3_videos": 3,
       "views_available": 3,
-      "q3_views_total": 840,
-      "q3_views_average": 280,
-      "q3_views_median": 315,
+      "q3_views_total": 866,
+      "q3_views_average": 288.6666666666667,
+      "q3_views_median": 328,
       "top_video": {
         "id": "ead6e9d080c130f5be8d01463cf95e89",
         "title": "Как ML и AI изменили ритейл | По ту сторону №7: Максим Покусенко & Анатолий Карпов",
         "published_at": "2026-09-01T12:25:11.000Z",
-        "views": 316,
+        "views": 328,
         "url": "https://rutube.ru/video/ead6e9d080c130f5be8d01463cf95e89/",
         "duration": 3738,
         "origin_type": "rtb"
@@ -2161,7 +2161,7 @@
           "id": "861185b52457ed26e9cee8af366498a6",
           "title": "Кто преподаёт ИТ сегодня | По ту сторону №8: Ян Пиле & Илья Мещерин",
           "published_at": "2026-09-16T16:43:04.000Z",
-          "views": 209,
+          "views": 210,
           "url": "https://rutube.ru/video/861185b52457ed26e9cee8af366498a6/",
           "duration": 3060,
           "origin_type": "rtb"
@@ -2170,7 +2170,7 @@
           "id": "ead6e9d080c130f5be8d01463cf95e89",
           "title": "Как ML и AI изменили ритейл | По ту сторону №7: Максим Покусенко & Анатолий Карпов",
           "published_at": "2026-09-01T12:25:11.000Z",
-          "views": 316,
+          "views": 328,
           "url": "https://rutube.ru/video/ead6e9d080c130f5be8d01463cf95e89/",
           "duration": 3738,
           "origin_type": "rtb"
@@ -2179,7 +2179,7 @@
           "id": "9233167f12bc23f9eb53ed60fb467fb3",
           "title": "Зачем «Магниту» кассы без кассиров? | По ту сторону №6: Игорь Чечулин & Эдуард Ирышков",
           "published_at": "2026-08-18T14:35:04.000Z",
-          "views": 315,
+          "views": 328,
           "url": "https://rutube.ru/video/9233167f12bc23f9eb53ed60fb467fb3/",
           "duration": 2958,
           "origin_type": "rtb"
